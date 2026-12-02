@@ -1,6 +1,134 @@
 {
-  "generated_at": "2026-11-30T03:02:58Z",
+  "generated_at": "2026-12-02T17:08:16Z",
   "articles": [
+    {
+      "pmid": "43120172",
+      "title": "Deep Sedation Versus General Anesthesia in Extended Deep-Plane Rhytidectomy: Reconsidering the Role of General Anesthesia.",
+      "journal": "APS",
+      "journal_full": "Aesthetic plastic surgery",
+      "pub_date": "2026-12-01",
+      "abstract": "BACKGROUND: Extended deep-plane face and neck lift is traditionally performed under general anesthesia due to factors such as prolonged operative time and proximity to facial nerve branches. Nevertheless, general anesthesia may delay recovery and increase postoperative morbidity. Evidence regarding deep sedation in this setting remains limited.\n\nMETHODS: A prospective observational cohort of 120 consecutive patients undergoing primary extended deep-plane cervicofacial rhytidectomy under deep sedation with local anesthesia was analyzed. Intraoperative physiologic parameters, postoperative recovery (QoR-15, GCS) and early complications were recorded. A retrospective control group of 147 patients treated under general anesthesia was used for comparison.\n\nRESULTS: Intraoperative hemodynamic and respiratory parameters remained stable across all time points, with no conversions to endotracheal intubation. Compared with general anesthesia, deep sedation demonstrated comparable intraoperative physiologic profiles. At 2 h postoperatively, all patients in the sedation group achieved full cognitive recovery (GCS 15), whereas the general anesthesia group showed lower mean GCS (14.2). QoR-15 scores were significantly higher in the sedation cohort (124.2 vs 94.6; p < 0.05). Postoperative nausea and vomiting occurred in 0.9% versus 1.4%, respectively. Early complication rates were low (1.9%) and comparable between groups.\n\nCONCLUSIONS: Deep sedation combined with local anesthesia provides stable intraoperative conditions and improved early postoperative recovery compared with general anesthesia in selected patients undergoing extended deep-plane face and neck lift. This approach may represent a safe and effective alternative anesthetic strategy in appropriately selected cases.\n\nLEVEL OF EVIDENCE III: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "doi": "10.1007/s00266-026-06304-1",
+      "authors": [
+        "Pascali M",
+        "Cimmino A",
+        "Gratteri M",
+        "Marchese G",
+        "Sposato M",
+        "Nicolucci S",
+        "Massari L",
+        "Pascali F",
+        "Persichetti P"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "rejuv"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120172/",
+      "added_at": "2026-12-02T17:08:02Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-02T17:08:04Z",
+      "summary_zh": {
+        "headline": "深層沉靜搭配局部麻醉於延伸式deep-plane拉皮可改善術後恢復，安全性與全身麻醉相當。",
+        "points": [
+          "前瞻性觀察研究，深層沉靜組120人 vs 全身麻醉對照組147人，無需插管轉換。",
+          "術後2小時沉靜組認知完全恢復（GCS 15），全身麻醉組GCS 14.2；QoR-15評分124.2 vs 94.6（p<0.05）。",
+          "早期併發症率低且兩組相當（1.9%），術後噁心嘔吐發生率<2%，生理參數穩定。"
+        ],
+        "relevance": 5,
+        "reason": "直接影響deep-plane facelift的麻醉選擇與術後恢復管理，提供臨床決策依據。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-02T17:08:09Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43113724",
+      "title": "A New Strategy for Severe Cryptotia: Combining Cartilage Z-plasty with V-Y Advancement.",
+      "journal": "APS",
+      "journal_full": "Aesthetic plastic surgery",
+      "pub_date": "2026-11-30",
+      "abstract": "BACKGROUND: Severe cryptotia involves both cutaneous deficiency of the auriculocephalic sulcus and upper-pole cartilage deformity. Existing procedures often focus on soft tissue coverage, whereas correction of the intrinsic cartilage deformity may also be required in severe cases. This study describes a skin-graft-free approach combining a V-Y advancement flap with scaphoid cartilage Z-plasty and conchal cartilage reinforcement.\n\nMETHODS: This retrospective case series included 25 consecutive patients with severe cryptotia involving 27 ears. Postoperative outcomes and complications were evaluated during follow-up. Aesthetic outcomes were independently assessed from de-identified postoperative photographs by two blinded plastic surgeons using a 4-point Likert scale. Inter-rater reliability and exact 95% confidence intervals for key binary outcomes were calculated.\n\nRESULTS: Follow-up ranged from 6 to 13 months (mean, 8 months). All flaps survived (27/27 ears; 95% exact confidence interval [CI], 87.2-100%). No major complication or recurrence was observed (0/27 ears; 95% exact CI, 0-12.8%). The reconstructed ears demonstrated a visibly defined auriculocephalic sulcus and a satisfactory overall contour. The mean Likert scores assigned by the two assessors were 3.5 ± 0.5 and 3.6 ± 0.5. Exact agreement was achieved for 23 of 27 ears (85.2%), with a linearly weighted Cohen's kappa of 0.70 (bootstrap 95% CI, 0.41-0.93).\n\nCONCLUSIONS: In this small case series, the technique was associated with satisfactory short-term contour outcomes, with no observed recurrence or major complication. However, the findings should be interpreted cautiously because of the small sample size, short follow-up, lack of a comparator group, and absence of paired postoperative anthropometric measurements. Larger prospective comparative studies with longer follow-up are required.\n\nLEVEL OF EVIDENCE IV: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "doi": "10.1007/s00266-026-06439-1",
+      "authors": [
+        "Di W",
+        "Zhang Q",
+        "Guo R",
+        "Wang B",
+        "Liu T"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "wound"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113724/",
+      "added_at": "2026-12-02T17:08:02Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-02T17:08:04Z",
+      "summary_zh": {
+        "headline": "隱耳症合併軟骨變形可用 V-Y 推進瓣搭配軟骨 Z-成形術無植皮重建。",
+        "points": [
+          "25 名患者 27 耳隱耳症，結合 V-Y 推進瓣與舟狀軟骨 Z-成形術及耳甲軟骨補強。",
+          "追蹤 6–13 月（平均 8 月），瓣膜 100% 存活，無重大併發症或復發（0/27 耳）。",
+          "美學評分平均 3.5–3.6/4 分，兩位評估者 85.2% 完全一致（Cohen's kappa 0.70），但樣本小、追蹤短、無對照組。"
+        ],
+        "relevance": 2,
+        "reason": "隱耳症屬耳部重建，非五大主題範圍；與慢性傷口無關，為誤抓。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-02T17:08:12Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43113723",
+      "title": "A Retrospective Study on Symmetry Outcome of Staged Blepharoptosis Correction using Levator Advancement with or without Bridge Technique.",
+      "journal": "APS",
+      "journal_full": "Aesthetic plastic surgery",
+      "pub_date": "2026-11-30",
+      "abstract": "BACKGROUND: Asymmetry is one of the main causes of unsatisfactory outcomes after surgical treatment of ptosis. Traditional surgical treatments, such as levator advancement, have primarily focused on functional correction. In this study, we aimed to evaluate both the postoperative functional and aesthetic symmetry outcomes in patients with asymmetry or unilateral ptosis.\n\nMETHODS: This study evaluated the efficacy of levator advancement with or without bridge technique for the treatment of asymmetrical or unilateral ptosis. Patients who underwent ptosis correction via levator advancement with or without bridge technique between 2018 and 2022 were included. Marginal reflex distance 1 (MRD1) and tarsal platform show (TPS) were recorded before and after surgery. Additionally, the scar cosmesis assessment and rating scale (SCAR) was used to evaluate scar appearance, and the aesthetic outcomes of these patients were also assessed.\n\nRESULTS: A total of 29 patients (37 eyelids) were analyzed. No significant difference was found in symmetry success between the bridge technique and levator advancement without the bridge technique. In both groups, the symmetry of eyelids significantly improved after surgical treatment. Modified SCAR scores for mild-to-moderate ptosis corrected with bridge technique were significantly lower compared to those corrected without bridge technique. Further, the aesthetic scores of ptosis corrected with bridge technique were higher than those corrected without bridge technique.\n\nCONCLUSION: Both the bridge technique and traditional levator advancement are effective for ptosis correction, while the bridge technique may offer aesthetic advantages, particularly in terms of aesthetic outcomes.\n\nLEVEL OF EVIDENCE IV: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "doi": "10.1007/s00266-026-06381-2",
+      "authors": [
+        "Wang Y",
+        "Ding F",
+        "Shan S",
+        "Yang J",
+        "Yu W"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "eye"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113723/",
+      "added_at": "2026-12-02T17:08:02Z",
+      "oa_url": "https://doi.org/10.1007/s00266-026-06381-2",
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-02T17:08:04Z",
+      "summary_zh": {
+        "headline": "眼瞼下垂提肌前徙術加橋接技術改善對稱性與美觀度，但功能矯正效果相當。",
+        "points": [
+          "回顧性研究，29名患者37眼，比較提肌前徙術加/不加橋接技術治療不對稱或單側眼瞼下垂。",
+          "兩組MRD1與tarsal platform show對稱性均顯著改善，無統計差異；橋接技術SCAR評分與美觀評分優於傳統術式。",
+          "橋接技術在輕中度下垂患者的疤痕美觀度與整體美觀評分更佳，但功能矯正效果相當。",
+          "證據等級IV，樣本數小，缺乏長期追蹤與客觀美觀度量化指標。"
+        ],
+        "relevance": 5,
+        "reason": "直接涉及眼瞼下垂矯正手術技巧選擇，提供橋接技術的美觀優勢證據，影響臨床決策。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-02T17:08:16Z",
+        "basis": "abstract"
+      }
+    },
     {
       "pmid": "43095718",
       "title": "Bone-preserving Granulation on Exposed Calvaria Using Combined Low-temperature Plasma and Negative-pressure Wound Therapy.",
