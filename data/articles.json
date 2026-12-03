@@ -1,6 +1,128 @@
 {
-  "generated_at": "2026-12-02T17:08:16Z",
+  "generated_at": "2026-12-03T21:16:30Z",
   "articles": [
+    {
+      "pmid": "43127083",
+      "title": "Foundation versus Surface Bony Techniques in Hybrid Dorsal Preservation Rhinoplasty: A Propensity Score-matched Cohort Study.",
+      "journal": "APS",
+      "journal_full": "Aesthetic plastic surgery",
+      "pub_date": "2026-12-02",
+      "abstract": "BACKGROUND: Hybrid dorsal preservation rhinoplasty integrates preservation and structural principles. Foundation and surface bony techniques are used for dorsal contouring, but comparative outcome data remain limited.\n\nOBJECTIVE: To evaluate clinical equivalence between foundation and surface bony techniques within hybrid septal-T dorsal preservation rhinoplasty using validated patient-reported outcome measures (PROMs).\n\nMETHODS: A retrospective propensity score-matched cohort study included 134 patients (67 per group) undergoing hybrid dorsal preservation rhinoplasty (2020-2025). Patients were categorized by bony management strategy: foundation (impaction osteotomies) or surface (dorsal aesthetic line osteotomies). PROMs (FACE-Q Nose and Nostrils, NOSE, SCHNOS, Utrecht Questionnaire with VAS) were assessed preoperatively and at 3 and 6 months. Longitudinal changes were analyzed using linear mixed-effects models in multiply imputed datasets with sensitivity analyses. Clinical equivalence across the seven continuous PROMs was tested using two one-sided tests (TOST) with published equivalence margins where available and, for the Utrecht Questionnaire and VAS, exploratory distribution-based margins.\n\nRESULTS: Both techniques demonstrated substantial improvement across aesthetic, functional, and psychosocial domains at 6 months (all p < 0.001 for time effects). Equivalence testing showed that 90% confidence intervals for the differential 6 month improvement lay entirely within predefined equivalence margins for all PROM domains. Although SCHNOS-O demonstrated a statistically significant time-by-technique interaction favoring the foundation technique (β = - 16.41; 95% CI, - 26.22-- 6.61; Holm-adjusted p = 0.007), the between-technique difference remained within the predefined equivalence margin.\n\nCONCLUSION: Within a hybrid septal-T preservation framework, foundation and surface bony techniques showed outcome comparability within predefined equivalence margins across short-term patient-reported outcomes. Technique selection may therefore be guided by anatomical considerations and surgical preference rather than expectations of clinically meaningful differences.\n\nLEVEL OF EVIDENCE II: This journal requires that authors assign a level of evidence to each article. For a full description of thes e Evidence Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "doi": "10.1007/s00266-026-06431-9",
+      "authors": [
+        "Declau F",
+        "Bilotta G",
+        "Bernaerts C",
+        "Fransen E",
+        "Pingnet L"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "nose"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127083/",
+      "added_at": "2026-12-03T21:16:13Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-03T21:16:16Z",
+      "summary_zh": {
+        "headline": "混合型鼻背保留術中，地基式與表面式骨鑿技術於短期患者報告結果具臨床等效性。",
+        "points": [
+          "回顧性傾向分數配對隊列研究，134名患者（各組67人），2020-2025年間接受混合型鼻背保留術，比較地基式（impaction osteotomies）與表面式（dorsal aesthetic line osteotomies）骨鑿技術。",
+          "兩組在6個月時於美學、功能、心理社會領域均顯著改善（p<0.001），等效性檢驗顯示所有PROM域的90%信賴區間均落在預定等效邊界內。",
+          "SCHNOS-O顯示統計顯著的時間-技術交互作用利於地基式技術（β=-16.41），但組間差異仍在預定等效邊界內，臨床意義有限。",
+          "短期隨訪（3、6個月），未提供長期結果；技術選擇可基於解剖考量與術者偏好而非預期臨床差異。"
+        ],
+        "relevance": 4,
+        "reason": "屬鼻整形主題，提供混合型鼻背保留術兩種骨鑿技術的實證比較，有助臨床決策，但僅短期結果。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-03T21:16:22Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43127082",
+      "title": "What is a Minilift? A Scoping Review of a Shifting Term and an Anatomical Reporting Framework for Short-scar Facelift Procedures.",
+      "journal": "APS",
+      "journal_full": "Aesthetic plastic surgery",
+      "pub_date": "2026-12-02",
+      "abstract": "BACKGROUND: The term minilift has been used for more than five decades without a consistent definition, complicating comparison between techniques. We examined how the term has been used and whether it corresponds to a consistent anatomical category and proposed a framework for reporting short-scar facelift procedures.\n\nMETHODS: PRISMA-ScR-guided scoping review of 78 publications (1970-2026). The five publications that name and describe a \"mini\" technique were compared with the wider corpus, and every publication describing a single discrete technique was classified by anatomical plane (Types I-IV, Type II subdivided by SMAS manoeuvre), with retaining ligament release recorded as an independent modifier.\n\nRESULTS: The five mini publications share one discriminating feature-a short incision-and differ in region, plane and what is \"limited\". Of 49 classifiable publications, 39 (80%) were Types I-II and 10 (20%) Types III-IV; four (8%) described SMAS management too ambiguously for unequivocal Type II/III assignment. The 13 publications applying \"mini\" to their own technique spanned Types I-IV (11 of 13 Types I-II), a distribution similar to the corpus, so the label did not select a narrower anatomical subset. Equivalent operations appeared under several names, and \"mini\" was applied to deep-plane surgery.\n\nCONCLUSIONS: No distinct surgical entity consistently corresponds to \"minilift\". The term behaves as a relational label whose referent shifts with the reference facelift of each era. We propose reporting procedures as \"short-scar facelift\" with anatomical type, SMAS management, ligament release, and neck treatment; this framework is preliminary and requires external validation.\n\nNO LEVEL ASSIGNED: This journal requires that authors assign a level of evidence to each submission to which Evidence-Based Medicine rankings are applicable. This excludes Review Articles, Book Reviews, and manuscripts that concern Basic Science, Animal Studies, Cadaver Studies, and Experimental Studies. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "doi": "10.1007/s00266-026-06455-1",
+      "authors": [
+        "Bosch A",
+        "Fakih-Gomez N"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "rejuv"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127082/",
+      "added_at": "2026-12-03T21:16:13Z",
+      "oa_url": "https://doi.org/10.1007/s00266-026-06455-1",
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-03T21:16:16Z",
+      "summary_zh": {
+        "headline": "Minilift 定義不一致，建議改用「短疤痕 facelift」搭配解剖分類框架報告。",
+        "points": [
+          "78篇文獻回顧（1970-2026），minilift 跨越所有解剖類型（Types I-IV），無一致定義，僅共同特徵為短切口。",
+          "可分類的49篇中，80%為Types I-II，20%為Types III-IV；同一手術常用多個名稱，deep-plane 手術也被標為 minilift。",
+          "提議改用「short-scar facelift」搭配解剖類型、SMAS 處理、韌帶釋放、頸部治療等標準化報告框架，但需外部驗證。"
+        ],
+        "relevance": 4,
+        "reason": "直接涉及 facelift 術式分類與報告標準化，有助臨床溝通與文獻比較，但屬概念框架而非新技術。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-03T21:16:26Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43128394",
+      "title": "Dual Venous Drainage Using the Native Y-bifurcation of the Great Saphenous Vein in Free-flap Reconstruction.",
+      "journal": "PRS-GO",
+      "journal_full": "Plastic and reconstructive surgery. Global open",
+      "pub_date": "2026-12-01",
+      "abstract": "BACKGROUND: Adequate venous drainage is critical to free-flap survival, and dual venous outflow is particularly valuable in flaps reliant on paired venae comitantes, such as the anterolateral thigh flap. Identifying 2 suitable recipient veins is often difficult in trauma, diabetic vasculopathy, lymphedema, or reoperative surgical fields.\n\nMETHODS: We retrospectively reviewed 3 cases of free anterolateral thigh flap reconstruction in which the native Y-bifurcation of the great saphenous vein (GSV) was used to simultaneously drain both venae comitantes-as a free vein graft in 2 cases (upper-limb trauma; a lymphedema-affected lower limb) and as an in situ pedicled conduit in 1 case (diabetic foot).\n\nRESULTS: All 3 flaps survived completely, with no venous congestion, thrombosis, or need for reexploration.\n\nCONCLUSIONS: The native Y-bifurcation of the GSV is a reliable dual-outflow option for free-flap reconstruction in vessel-depleted extremities. A bifurcated GSV configuration has previously been reported in craniofacial reconstruction and as an arteriovenous loop; to the best of our knowledge, this is the first report of its use as a dual venous drainage conduit in extremity free-flap reconstruction.",
+      "doi": "10.1097/GOX.0000000000008301",
+      "authors": [
+        "Jayachandiran AP",
+        "Rao Venkata Mahipathy SR",
+        "Rajendran S",
+        "Jaganathan V",
+        "Ananthappan M"
+      ],
+      "year": "2026",
+      "volume": "14",
+      "issue": "12",
+      "pages": "e8301",
+      "topics": [
+        "wound"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128394/",
+      "added_at": "2026-12-03T21:16:13Z",
+      "oa_url": "https://doi.org/10.1097/gox.0000000000008301",
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-03T21:16:17Z",
+      "summary_zh": {
+        "headline": "大隱靜脈Y分叉可作為遊離皮瓣雙靜脈引流的可靠選項，特別適用於血管缺乏的肢體重建。",
+        "points": [
+          "回顧性分析3例前外側大腿皮瓣重建，利用大隱靜脈原生Y分叉同時引流雙側伴行靜脈，其中2例作為遊離靜脈移植、1例作為原位帶蒂導管。",
+          "所有3例皮瓣完全存活，無靜脈充血、血栓形成或需要再探查，證實該技術的可靠性。",
+          "此技術特別適用於創傷、糖尿病血管病變、淋巴水腫或再手術患者等血管選擇有限的情況。",
+          "為首次報告將GSV Y分叉用於肢體遊離皮瓣雙靜脈引流，過往僅見於顱顏重建和動靜脈迴路。"
+        ],
+        "relevance": 3,
+        "reason": "屬於遊離皮瓣重建技術，與慢性傷口重建相關但非主要焦點，案例數少且為技術報告。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-03T21:16:30Z",
+        "basis": "abstract"
+      }
+    },
     {
       "pmid": "43120172",
       "title": "Deep Sedation Versus General Anesthesia in Extended Deep-Plane Rhytidectomy: Reconsidering the Role of General Anesthesia.",
