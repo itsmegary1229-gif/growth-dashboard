@@ -1,6 +1,48 @@
 {
-  "generated_at": "2026-12-05T03:14:22Z",
+  "generated_at": "2026-12-06T02:53:52Z",
   "articles": [
+    {
+      "pmid": "43139735",
+      "title": "Deep learning-based automated multi-structure craniomaxillofacial segmentation for computer-aided orthognathic surgical simulation.",
+      "journal": "IJOMS",
+      "journal_full": "International journal of oral and maxillofacial surgery",
+      "pub_date": "2026-12-04",
+      "abstract": "Accurate segmentation of craniomaxillofacial (CMF) structures is essential for computer-aided surgical simulation and planning in orthognathic surgery. This preliminary feasibility study aimed to develop and evaluate a deep learning-based automated multi-class segmentation framework for 15 clinically relevant CMF structures from computed tomography (CT) images. Fifteen CMF structures were manually annotated on 50 preoperative CT images from patients with jaw deformities. A three-dimensional nnU-Net-based model was trained on 30 cases, validated on 10 cases, and tested on an independent set of 10 cases. Segmentation performance was evaluated using region-based metrics including Jaccard index (JI), Dice similarity coefficient (DSC), precision (PR), and recall (RC), as well as boundary-based metrics including average symmetric surface distance (ASSD) and 95th percentile Hausdorff distance (95HD). The proposed framework achieved mean JI, DSC, PR, and RC of 0.9252 ± 0.0262, 0.9597 ± 0.0157, 0.9612 ± 0.0119, and 0.9597 ± 0.0198, respectively. Boundary accuracy showed a mean ASSD of 0.2228 ± 0.0811 mm and a mean 95HD of 0.8739 ± 0.4070 mm on the test dataset. Automated segmentation of all 15 structures was completed in <120 s per case. This deep learning framework enables fast and accurate multi-structure CMF segmentation from CT images, substantially reducing the manual labeling burden while providing anatomically detailed inputs suitable for computer-aided orthognathic surgical simulation.",
+      "doi": "10.1016/j.ijom.2026.11.020",
+      "authors": [
+        "Yang S",
+        "Kim D",
+        "Gu K",
+        "Jung L",
+        "Xiong K",
+        "Gateno J"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "contour"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139735/",
+      "added_at": "2026-12-06T02:53:44Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-06T02:53:47Z",
+      "summary_zh": {
+        "headline": "深度學習自動分割顱頜面15個結構，加速正顎手術電腦模擬規劃。",
+        "points": [
+          "nnU-Net模型在50例顎骨畸形患者CT上訓練驗證，測試集10例達Dice係數0.9597±0.0157高精度。",
+          "自動分割邊界精度ASSD 0.22mm、95HD 0.87mm，單例耗時<120秒，大幅減少手動標註負擔。",
+          "樣本量小（訓練30例）為初步可行性研究，需更大規模驗證；未報告臨床應用對手術計畫改善的實際影響。"
+        ],
+        "relevance": 4,
+        "reason": "正顎手術術前規劃工具，提升電腦模擬效率，但屬輔助技術而非直接手術技巧改變。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-06T02:53:52Z",
+        "basis": "abstract"
+      }
+    },
     {
       "pmid": "43127083",
       "title": "Foundation versus Surface Bony Techniques in Hybrid Dorsal Preservation Rhinoplasty: A Propensity Score-matched Cohort Study.",
@@ -1786,9 +1828,9 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/42986403/",
       "added_at": "2026-11-06T01:56:00Z",
-      "oa_url": null,
-      "oa_pdf": false,
-      "oa_checked_at": "2026-11-06T01:56:02Z",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00266-026-06404-y.pdf",
+      "oa_pdf": true,
+      "oa_checked_at": "2026-12-06T02:53:47Z",
       "summary_zh": {
         "headline": "玻尿酸複合注射改善臉部膚質，84.9% 患者達治療反應，安全性良好。",
         "points": [
