@@ -1,6 +1,130 @@
 {
-  "generated_at": "2026-12-08T07:22:06Z",
+  "generated_at": "2026-12-09T06:18:08Z",
   "articles": [
+    {
+      "pmid": "43149724",
+      "title": "The Re-Point System: A Structured and Anatomically-guided Approach for Mid-face Rejuvenation with Purajuve.",
+      "journal": "APS",
+      "journal_full": "Aesthetic plastic surgery",
+      "pub_date": "2026-12-07",
+      "abstract": "BACKGROUND: Polycaprolactone filler outcomes depend on injection technique. We describe the Purajuve-specific Re-Point system for anatomy-guided facial rejuvenation.\n\nMETHODS: The system combines Four-Zone contouring and Five-Point ligamentous reinforcement. We assessed a standardized swelling solution at two dilutions for pH, osmolality, rheology, and microsphere morphology over 48 hours. Clinical protocols were developed for various treatment scenarios. A retrospective single-arm clinical cohort of 15 patients treated with the Re-Point protocol was followed for 6 months. Outcomes included nasolabial fold severity, investigator- and patient-rated Global Aesthetic Improvement Scale (GAIS), as well as 3D volumetric analysis in 10 patients.\n\nRESULTS: The recommend solution maintained pH 7.35-7.50 and osmolality 310-394 mOsm/kg. At 1:0.2 dilution, elastic modulus (G') ranged from 162.4 to 957.6 Pa across frequencies, versus 4.5-69.1 Pa at 1:1; microspheres remained intact. Mean NLFSS decreased from 2.75 ± 0.44 at baseline to 0.99 ± 0.26 after injection. Mean patient-rated GAIS was 2.87 ± 0.35 and operator and independent-observer ratings were 3 or higher in 71/75 assessments (94.7%). In 10 patients, mean 6-month wrinkle volume decreased from baseline by 0.17 ± 0.07 mL nasolabially and 0.22 ± 0.23 mL periorally. No serious adverse events occurred.\n\nCONCLUSION: The Re-Point system provides an anatomically guided, Purajuve-specific framework supported by in vitro characterization and preliminary 6-month clinical follow-up. It aims to improve reproducibility and safety of injection, but validation in larger controlled studies is required.\n\nLEVEL OF EVIDENCE IV: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "doi": "10.1007/s00266-026-06477-9",
+      "authors": [
+        "Wang X",
+        "Law J",
+        "Liu Q",
+        "Wei P",
+        "Wang G",
+        "Zheng X"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "rejuv"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149724/",
+      "added_at": "2026-12-09T06:17:50Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-09T06:17:52Z",
+      "summary_zh": {
+        "headline": "Purajuve 注射系統化方案（Re-Point）改善中臉老化，6 個月追蹤顯示鼻唇溝明顯改善。",
+        "points": [
+          "15 名患者單臂回溯性研究，6 個月追蹤；鼻唇溝嚴重度從 2.75 降至 0.99，患者滿意度評分 2.87/4。",
+          "體外測試顯示推薦稀釋液（1:0.2）維持生理 pH 與滲透壓，彈性模數（G'）162.4–957.6 Pa，微球完整性保持。",
+          "3D 體積分析 10 名患者，鼻唇溝皺紋體積減少 0.17 mL、口周減少 0.22 mL；無嚴重不良事件。",
+          "作者承認樣本數小、缺乏對照組，需更大型對照研究驗證。"
+        ],
+        "relevance": 4,
+        "reason": "屬年輕化主題，提供 Purajuve 注射技巧與中臉填充的系統化方案，但樣本小、證據等級 IV，臨床應用價值中等。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-09T06:18:00Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43149721",
+      "title": "Anatomy-guided Pressure Redistribution Reduces Contralateral Auricular Injury During Microtia Reconstruction.",
+      "journal": "APS",
+      "journal_full": "Aesthetic plastic surgery",
+      "pub_date": "2026-12-07",
+      "abstract": "BACKGROUND: Prolonged head rotation during microtia reconstruction can expose the opposite ear to sustained focal pressure and shear forces. Although auricular pressure injury has been documented in other perioperative settings, data on its occurrence and site-specific prevention during microtia reconstruction remain limited.\n\nMETHODS: This prospective, non-randomised controlled study included 180 consecutive patients who underwent unilateral microtia reconstruction using the tissue expansion technique. Patients were sequentially allocated by admission period to conventional protection or anatomy-informed pressure redistribution using soft silicone foam dressings (90 per group). The primary outcome was the incidence and severity of contralateral auricular pressure injury. Secondary outcomes included the early skin response, short-term changes in skin status, and perioperative satisfaction.\n\nRESULTS: Contralateral auricular pressure injury occurred in 4/90 patients (4.4%) in the intervention group and 23/90 (25.6%) in the control group (P < 0.001). All injuries in the intervention group were classified as stage I, whereas stage II-III injuries were recorded in the control group. The intervention group had less immediate postoperative erythema, and the distribution of changes in skin status at 60 min differed between groups (P < 0.05).\n\nCONCLUSIONS: An anatomy-informed silicone foam protocol was associated with fewer contralateral auricular pressure injuries during microtia reconstruction. It may provide a practical adjunct to routine intraoperative repositioning; the findings require confirmation in randomised studies.\n\nLEVEL OF EVIDENCE III: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "doi": "10.1007/s00266-026-06473-z",
+      "authors": [
+        "Song S",
+        "Wang D",
+        "Shang H",
+        "Li J",
+        "Huang Z",
+        "Wang Y"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "wound"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149721/",
+      "added_at": "2026-12-09T06:17:50Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-09T06:17:52Z",
+      "summary_zh": {
+        "headline": "微耳重建術中對側耳壓力傷害：解剖導向矽膠敷料可降低發生率至4.4%",
+        "points": [
+          "前瞻性對照研究，180名患者（各90人），介入組壓力傷害發生率4.4% vs 對照組25.6%（P<0.001）",
+          "介入組所有傷害為第一期，對照組出現第二至三期傷害；介入組術後紅斑與皮膚狀態改善更明顯",
+          "採用解剖導向軟矽膠敷料進行壓力重分配，可作為常規術中重新定位的實用輔助方法"
+        ],
+        "relevance": 2,
+        "reason": "微耳重建屬耳部重建，非五大主題範圍；壓力傷害預防為周邊議題，臨床相關性有限。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-09T06:18:04Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43149718",
+      "title": "The Reverse Asian Blepharoplasty: Double-to-Single-Eyelid Transformation.",
+      "journal": "APS",
+      "journal_full": "Aesthetic plastic surgery",
+      "pub_date": "2026-12-07",
+      "abstract": "BACKGROUND: As Asian eyelid beauty ideals continue to evolve, a growing number of predominantly male patients with congenital high supratarsal folds are seeking a monolid appearance. We present a surgical technique to efface the supratarsal crease to confer a monolid appearance, which we term reverse Asian blepharoplasty.\n\nMETHODS: A retrospective study was conducted of all male patients seeking transformation from congenital double-eyelid-to-single-eyelid configuration between September 2007 and November 2024. Thirty-one patients (62 eyelids) without history of previous upper eyelid surgery underwent the reverse Asian blepharoplasty surgery. This surgery differs from previously published descriptions of lowering iatrogenically created supratarsal folds in (1) incision location, (2) method of dissection, and (3) use of a robust orbicularis oculi muscle interposition flap harvested from the caudal aspect of the eyelid.\n\nRESULTS: Thirty-one male patients were included in the study. Follow-up ranged from 6 months to 10 years. All patients achieved monolid appearance within 6 months of surgery. Five skin excision revision operations were performed on 4 patients to address excess skin resting on the eyelash line that persisted 6 months beyond the initial surgery. All study patients reported satisfaction with surgical results and no patient requested surgery to restore double-eyelid appearance. No complications were encountered. None of the patients experienced spontaneous recurrence of double-eyelid configuration during the follow-up period.\n\nCONCLUSIONS: The reverse Asian blepharoplasty technique is a highly effective way to create monolid appearance in patients seeking reversal of congenitally high supratarsal creases.\n\nLEVEL OF EVIDENCE IV: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "doi": "10.1007/s00266-026-06481-z",
+      "authors": [
+        "Liang WC",
+        "Jong LR",
+        "Chang SH"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "eye"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149718/",
+      "added_at": "2026-12-09T06:17:50Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-09T06:17:53Z",
+      "summary_zh": {
+        "headline": "雙眼皮轉單眼皮手術：31例男性患者長期追蹤結果滿意，無併發症。",
+        "points": [
+          "回顧性研究，31名男性患者（62眼）接受反向亞洲眼瞼成形術，追蹤期6個月至10年，全數達成單眼皮外觀。",
+          "手術技巧創新：改變切口位置、解剖方式，並使用眼輪匝肌下方的肌肉瓣進行間置，與既往降低人工上瞼褶的術式不同。",
+          "4名患者（5眼）於術後6個月後因睫毛線上方皮膚過多進行修正手術；全數患者滿意度高，無人要求恢復雙眼皮，追蹤期間無自發性復發。"
+        ],
+        "relevance": 4,
+        "reason": "屬眼周整形主題，提供創新的單眼皮成形技術與長期臨床結果，但針對特定族群與審美需求。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-09T06:18:08Z",
+        "basis": "abstract"
+      }
+    },
     {
       "pmid": "43147900",
       "title": "Adipose Core Grafting for the Correction of Sunken Upper Eyelids.",
@@ -1705,7 +1829,7 @@
       "added_at": "2026-11-09T01:19:30Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-09T01:19:33Z",
+      "oa_checked_at": "2026-12-09T06:17:53Z",
       "summary_zh": {
         "headline": "單側髁突過度增生的髁突切除術：15%患者需二次正顎手術，三種技術無顯著差異。",
         "points": [
