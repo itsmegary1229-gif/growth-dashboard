@@ -1,6 +1,130 @@
 {
-  "generated_at": "2026-12-09T06:18:08Z",
+  "generated_at": "2026-12-10T10:04:50Z",
   "articles": [
+    {
+      "pmid": "43155219",
+      "title": "Can Generative AI Visually Represent Patient-expressed Aesthetic Goals As Rhinoplasty Outcome Simulations? A Plastic Surgeon-based Feasibility Evaluation.",
+      "journal": "APS",
+      "journal_full": "Aesthetic plastic surgery",
+      "pub_date": "2026-12-08",
+      "abstract": "BACKGROUND: Artificial intelligence (AI) is increasingly explored in aesthetic surgery for facial analysis, planning, and outcome simulation. However, existing rhinoplasty simulation approaches have limitations, as many rely on image-based prediction or surgeon-driven modification rather than direct interpretation of patient-expressed aesthetic goals. This study evaluated whether generative AI could visually represent patient-expressed aesthetic goals as realistic rhinoplasty outcome simulations using synthetic data.\n\nMETHODS: This observational cross-sectional study used AI-generated rhinoplasty cases representing diverse nasal deformities, facial types, and ethnic backgrounds. Images were generated using a generative AI platform under a standardized protocol. Patient aesthetic goals, formulated to reflect real clinical consultations, were used to generate outcome simulations in a controlled synthetic workflow. Consultant plastic surgeons evaluated AI performance using a structured questionnaire assessing perceived visual concordance with patient-expressed aesthetic goals, aesthetic outcome, surgical plausibility, facial identity preservation, and educational and counselling utility.\n\nRESULTS: AI-generated simulations reproduced major structural nasal modifications, particularly dorsal contour changes, which achieved the highest pooled domain rating (median 5 [IQR 4.5-5]). Nostril appearance was rated highly (median 4.5 [IQR 4-5]), while tip-related domains and nasal length modification were favourably rated (median 4). Bridge width and alar base adjustments showed greater variability (median 4 [IQR 3-4]). Global evaluation showed favourable ratings for aesthetic harmony, surgical feasibility, and counselling utility, while resident education achieved the highest rating (median 5 [IQR 4-5]).\n\nCONCLUSION: This study provides a structured feasibility framework for evaluating AI-driven rhinoplasty simulation based on patient-expressed aesthetic goals rather than image-only prediction. Generative AI may support counselling, expectation management, preoperative planning, and resident education within a standardized synthetic environment.\n\nLEVEL OF EVIDENCE V: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "doi": "10.1007/s00266-026-06484-w",
+      "authors": [
+        "Jefri ZE",
+        "Alghamdi AM",
+        "Albarrati AM",
+        "Alsuhaim MM",
+        "Alnoman H",
+        "Khouj OT",
+        "Almutairi KM"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "nose"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155219/",
+      "added_at": "2026-12-10T10:04:35Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-10T10:04:37Z",
+      "summary_zh": {
+        "headline": "生成式AI可將患者美學目標轉化為鼻整形模擬，尤其在背部輪廓改變表現最佳。",
+        "points": [
+          "合成數據研究，整形外科醫師評估AI生成的鼻整形模擬與患者表達目標的視覺一致性；背部輪廓改變評分最高（中位數5），鼻尖相關域評分中等（中位數4）。",
+          "AI模擬在美學協調、手術可行性、諮詢效用評分良好，住院醫師教育評分最高（中位數5），但鼻橋寬度與鼻翼底部調整變異性較大。",
+          "研究基於患者表達目標而非單純影像預測的框架，可支持術前諮詢、期望管理與教育，但為合成環境下的可行性評估，臨床應用需進一步驗證。"
+        ],
+        "relevance": 4,
+        "reason": "鼻整形術前模擬與患者溝通工具直接相關，但為AI可行性評估而非臨床療效研究。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-10T10:04:43Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43155217",
+      "title": "Study on the Surgical Pathway of Double-eyelid Surgery for Different Types of Upper Eyelid Contour Characteristics.",
+      "journal": "APS",
+      "journal_full": "Aesthetic plastic surgery",
+      "pub_date": "2026-12-08",
+      "abstract": "BACKGROUND: Double-eyelid surgery is one of the most common cosmetic procedures among Asian populations. However, the occurrence of complications can significantly reduce patient satisfaction. In particular, the disappearance of the double-eyelid crease is a direct indicator of surgical failure. Given the considerable individual variation in upper eyelid contour characteristics, surgical techniques should be personalized based on each patient's anatomical features to achieve a stable palpebral crease.\n\nMETHODS: The patients who underwent double-eyelid surgery at our center from March 2023 to May 2025 were retrospectively reviewed. Seven types of upper eyelid contour are described and illustrated, based on the vector relationship between the anterior pole of eyeball and the orbital rim, as well as the volume of the upper eyelid. In addition to the basic technique, auxiliary methods such as eyelid volume reduction (EVR), eyelid volume redistribution (EVRD), and eyelid volume augmentation (EVA) were employed to facilitate the stable formation of double-eyelid morphology.\n\nRESULTS: Three hundred and twenty-one patients were enrolled in this study. Patients were followed up for an average of 9.81 ± 5.72 months. All patients achieved durable crease persistence. Aesthetic outcomes were satisfactory for 282 patients (87.9%) and unsatisfactory for 39 patients (12.1%), including upper eyelid depression, upper eyelid puffiness or skin laxity, and asymmetric bilateral creases. Finally, twenty-six patients (8.1%) received additional revision surgery.\n\nCONCLUSIONS: Appropriate surgical techniques should be selected based on the vector relationship between the anterior pole of eyeball and orbital rim, as well as differences in upper eyelid volume, and sustained persistence of the upper eyelid crease can be achieved.\n\nLEVEL OF EVIDENCE IV: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "doi": "10.1007/s00266-026-06479-7",
+      "authors": [
+        "Ma JX",
+        "Bu X",
+        "Xie X",
+        "Xue HY",
+        "Li D"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "eye"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155217/",
+      "added_at": "2026-12-10T10:04:35Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-10T10:04:37Z",
+      "summary_zh": {
+        "headline": "根據上眼瞼輪廓特徵分類，客製化雙眼皮手術技巧可達87.9%滿意度。",
+        "points": [
+          "回顧性研究321名患者，平均追蹤9.81±5.72個月，所有患者均達成持久的眼瞼褶皺。",
+          "根據眼球前極與眶緣向量關係及上眼瞼體積，分為七種上眼瞼輪廓類型，搭配眼瞼體積縮減（EVR）、重分配（EVRD）或增加（EVA）等輔助技巧。",
+          "美容滿意度87.9%（282/321），12.1%不滿意主要為上眼瞼凹陷、浮腫或皮膚鬆弛、雙側褶皺不對稱，8.1%需修正手術。"
+        ],
+        "relevance": 5,
+        "reason": "直接針對雙眼皮手術分類與技巧選擇，提供客製化手術策略以改善併發症與長期效果。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-10T10:04:47Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43154907",
+      "title": "Comparison of inferior alveolar nerve neurosensory disturbance between conventional and low medial osteotomy techniques in mandibular sagittal split osteotomy: a randomized controlled trial.",
+      "journal": "IJOMS",
+      "journal_full": "International journal of oral and maxillofacial surgery",
+      "pub_date": "2026-12-08",
+      "abstract": "The aim of this study was to compare the neurosensory outcomes of the inferior alveolar nerve following bilateral sagittal split osteotomy (BSSO) using either a conventional high medial osteotomy or a low medial horizontal cut. This randomized controlled trial included 35 patients undergoing BSSO (70 osteotomies) for the treatment of a Class III deformity, divided into two groups based on the osteotomy technique: the study group (low medial cut) and the control group (conventional high medial cut). Neurosensory function was evaluated at 1, 6, and 9 months postoperatively using two-point discrimination (TPD), the brush direction test (BDT), and self-reported neurosensory disturbance on a visual analogue scale. No statistically significant difference in TPD or BDT responses, or in self-reported NSD was observed between the two groups at any follow-up assessment (all P > 0.05). At 9 months, normal BDT responses were recorded for more than 90% of osteotomy sides in both groups. The neurosensory disturbance was comparable between the low medial horizontal osteotomy and conventional osteotomy. There was no difference in neurosensory recovery between the two techniques in these patients with Class III skeletal deformities.",
+      "doi": "10.1016/j.ijom.2026.11.022",
+      "authors": [
+        "Tabrizi R",
+        "Shafie S",
+        "Azizi MR",
+        "Peacock ZS"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "contour"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154907/",
+      "added_at": "2026-12-10T10:04:35Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-10T10:04:37Z",
+      "summary_zh": {
+        "headline": "BSSO低位內側骨切與傳統高位骨切在下齒槽神經感覺恢復無顯著差異",
+        "points": [
+          "隨機對照試驗，35名患者70側下顎骨切，比較低位水平骨切vs傳統高位骨切",
+          "術後1、6、9個月評估：兩點辨別、刷毛方向測試、視覺類比量表，各時點P>0.05無統計差異",
+          "9個月時兩組>90%恢復正常刷毛方向反應，神經感覺障礙程度相當"
+        ],
+        "relevance": 5,
+        "reason": "直接針對BSSO技術改良與神經併發症，提供臨床決策依據，對正顎手術安全性有實用價值",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-10T10:04:50Z",
+        "basis": "abstract"
+      }
+    },
     {
       "pmid": "43149724",
       "title": "The Re-Point System: A Structured and Anatomically-guided Approach for Mid-face Rejuvenation with Purajuve.",
@@ -4794,7 +4918,7 @@
       "added_at": "2026-10-11T00:35:51Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-10T03:54:10Z",
+      "oa_checked_at": "2026-12-10T10:04:38Z",
       "summary_zh": {
         "headline": "經皮眶脂肪釋放術改善下眼瞼袋合併淚溝畸形，患者滿意度95.65%。",
         "points": [
@@ -4837,7 +4961,7 @@
       "added_at": "2026-10-10T01:24:49Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-10T03:54:11Z",
+      "oa_checked_at": "2026-12-10T10:04:38Z",
       "summary_zh": {
         "headline": "改良式眉下眼瞼整形術在術後早期減少皺紋，6個月後效果與傳統術式相當。",
         "points": [
@@ -4875,7 +4999,7 @@
       "added_at": "2026-10-10T01:24:49Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-10T03:54:11Z",
+      "oa_checked_at": "2026-12-10T10:04:38Z",
       "summary_zh": {
         "headline": "上眼瞼整形術在抗凝血或抗血小板治療下的安全性回應文",
         "points": [
