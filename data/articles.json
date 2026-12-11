@@ -1,6 +1,130 @@
 {
-  "generated_at": "2026-12-10T10:04:50Z",
+  "generated_at": "2026-12-11T11:16:42Z",
   "articles": [
+    {
+      "pmid": "43167137",
+      "title": "Hyaluronic acid versus chlorhexidine mouthwashes as adjuvants to non-surgical peri-implant mucositis therapy: randomized clinical trial.",
+      "journal": "IJOMS",
+      "journal_full": "International journal of oral and maxillofacial surgery",
+      "pub_date": "2026-12-10",
+      "abstract": "This randomized controlled trial was performed to evaluate the efficacy of a hyaluronic acid-based mouthwash (HA) versus 0.20% chlorhexidine (CHX) as adjuncts to non-surgical mechanical debridement in peri-implant mucositis. Sixty patients with at least one affected implant were randomly allocated to the HA or CHX group. Participants used the assigned mouthwash once daily for 14 days after each follow-up. Clinical parameters were recorded at baseline and at 3, 6, 9, and 12 months, including the probing depth (PD), plaque index (PI), bleeding on probing (BoP), bleeding score, suppuration index, and marginal mucosal condition. Data were analysed with non-parametric tests and multivariable regression at the 0.05 significance level. Both groups showed improvements in all indices over time. At 12 months, at the implant level, the HA group showed significantly lower PD (P < 0.001), PI (P < 0.001), and BoP (P < 0.001). At the patient level, PI (P < 0.001) and BoP (P < 0.001) were significantly lower in the HA group. Within the limitations of the study, both mouthwashes were effective. Further large-scale trials with biomarker analyses and extended follow-up are warranted.",
+      "doi": "10.1016/j.ijom.2026.11.026",
+      "authors": [
+        "Scribante A",
+        "Pascadopoli M",
+        "Pellegrini M",
+        "Parisi L",
+        "Chekal K",
+        "Butera A"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "wound"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167137/",
+      "added_at": "2026-12-11T11:16:23Z",
+      "oa_url": "https://doi.org/10.1016/j.ijom.2026.11.026",
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-11T11:16:26Z",
+      "summary_zh": {
+        "headline": "玻尿酸漱口水在種植體周圍黏膜炎非手術治療中優於氯己定",
+        "points": [
+          "60名患者隨機分配至玻尿酸（HA）或0.20%氯己定（CHX）組，使用漱口水14天後追蹤12個月",
+          "12個月時HA組在探診深度、菌斑指數、探診出血均顯著優於CHX組（P<0.001）",
+          "兩組都改善了臨床指標，但HA組效果更佳；作者建議需更大規模試驗與生物標誌物分析"
+        ],
+        "relevance": 2,
+        "reason": "種植體周圍黏膜炎屬口腔種植學，非整形外科五大主題範圍，與慢性傷口照護無直接關聯。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-11T11:16:34Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43162372",
+      "title": "The Effect of 2 Types of Septal Extension Graft Configurations on Nasal Tip Rotation and Projection: A Prospective, Randomized Clinical Trial.",
+      "journal": "ASJ",
+      "journal_full": "Aesthetic surgery journal",
+      "pub_date": "2026-12-10",
+      "abstract": "BACKGROUND: Septal extension grafts (SEGs) are a cornerstone of rhinoplasty, providing a stable control mechanism of nasal tip rotation (NTR) and projection. However, the specific influence of graft orientation on long-term stability and patient-reported outcomes remains incompletely elucidated.\n\nOBJECTIVES: This study was designed to compare the efficacy of vertical vs horizontal SEG configurations in establishing and maintaining NTR and projection after primary rhinoplasty.\n\nMETHODS: In this prospective, randomized, blinded clinical trial, patients undergoing primary rhinoplasty who required septal extension grafting were randomized to receive either a vertical or a horizontal SEG. Objective measurements of NTR and projection were obtained through standardized photographic analysis preoperatively and at 1 and 12 months postoperatively. Functional and aesthetic outcomes were assessed using the validated Standardized Cosmesis and Health Nasal Outcomes Survey (SCHNOS) and a visual analog scale.\n\nRESULTS: Sixty-two patients were enrolled (n = 31 per group). Both SEG configurations produced a significant increase in NTR that was constant through 12 months (P < .001 for both groups), with no significant intergroup differences. Both cohorts showed significantly better outcomes in SCHNOS functional and cosmetic scores, but the vertical SEG group demonstrated significantly greater improvement in total and cosmetic SCHNOS scores at 12 months.\n\nCONCLUSIONS: Both vertical and horizontal SEGs are effective for enhancing and maintaining NTR. However, vertical SEG configurations may offer superior patient-perceived functional and cosmetic outcomes.\n\nLEVEL OF EVIDENCE: 2 (THERAPEUTIC): For image description, please refer to the figure legend and surrounding text.",
+      "doi": "10.1093/asj/sjag238",
+      "authors": [
+        "Bazvand S",
+        "Sazgar AA",
+        "Saedi B"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "nose"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162372/",
+      "added_at": "2026-12-11T11:16:23Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-11T11:16:26Z",
+      "summary_zh": {
+        "headline": "垂直型鼻中隔延伸移植在鼻尖旋轉與投影的長期效果優於水平型",
+        "points": [
+          "前瞻性隨機對照試驗，62名患者（各組31人），比較垂直vs水平鼻中隔延伸移植（SEG）配置",
+          "兩種配置均顯著增加鼻尖旋轉，12個月內穩定無差異（P<0.001），但垂直型在SCHNOS評分改善更優",
+          "垂直SEG組在12個月時展現顯著更佳的功能性與美容SCHNOS總分，患者滿意度更高"
+        ],
+        "relevance": 5,
+        "reason": "直接針對鼻整形中SEG配置選擇的臨床決策，提供實證支持垂直型配置的長期效果與患者滿意度。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-11T11:16:37Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43161404",
+      "title": "Reframing Contemporary Aesthetic Rhinoplasty Outcomes: A Critical Narrative Review and Proposed Layered Evidence Framework.",
+      "journal": "APS",
+      "journal_full": "Aesthetic plastic surgery",
+      "pub_date": "2026-12-09",
+      "abstract": "BACKGROUND: Contemporary rhinoplasty combines access, dorsal treatment, structural support, instrumentation, and digital adjuncts. Treating these elements as mutually exclusive operations can attribute a favorable result to the wrong component and overlook the outcome that matters to the patient.\n\nMETHODS: We conducted a SANRA-informed critical narrative review supported by structured searches of PubMed/MEDLINE, Embase, and Scopus, updated through September 13, 2026, and outcome-specific evidence mapping. Two reviewers independently screened 35 candidate syntheses, resolved disagreements by consensus, and verified retained source data. One principal review was chosen for each quantitative question on clinical and methodological grounds. Review-level bias appraisal, overlap mapping, and diagnostic checks of published aggregates constrained interpretation; no de novo meta-analysis or formal certainty rating was performed.\n\nRESULTS: Access comparisons established neither superiority nor equivalence for nasal obstruction. Preservation-versus-reduction evidence suggested fewer recorded dorsal irregularities but more residual-or-recurrent hump events in separate, partly overlapping study sets dominated by one retrospective cohort. Procedures involving piezoelectric instrumentation showed a possible day-2 edema advantage without isolating the instrument or demonstrating broader recovery or long-term benefit. Digital task performance did not establish better surgical outcomes. Outcome heterogeneity, incomplete harms reporting, and poorly described cointerventions repeatedly limited attribution.\n\nCONCLUSIONS: Evidence is more informative about specific outcomes than technique labels. The proposed Layered Evidence Framework links anatomy and goals to the components changed, the outcome measured, its timing, and subsequent treatment. It is a testable structure for interpretation and study design, not a validated selection rule.\n\nLEVEL OF EVIDENCE V: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "doi": "10.1007/s00266-026-06434-6",
+      "authors": [
+        "Garcia-Lopez JA",
+        "Flores Garcia SA",
+        "Manzano Romero LF",
+        "Gamez Aponte EE",
+        "Saldivar-Reyes DA",
+        "Gonzalez-Cantu CM"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "nose"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161404/",
+      "added_at": "2026-12-11T11:16:23Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-11T11:16:26Z",
+      "summary_zh": {
+        "headline": "鼻整形文獻證據異質性高，提出分層框架以改善結果評估與研究設計。",
+        "points": [
+          "SANRA informed critical narrative review，檢索PubMed/MEDLINE/Embase/Scopus至2026年9月，篩選35篇候選綜述，最終納入主要研究進行outcome-specific evidence mapping。",
+          "入路選擇對鼻塞無優劣差異；保留vs削減背部證據顯示不規則性減少但復發/殘留駝峰增加；超聲骨刀可能減少術後第2天水腫，但未證實長期優勢；數位輔助未改善手術結果。",
+          "結論：證據對特定outcome比技術標籤更具信息量；提出Layered Evidence Framework連結解剖、目標、改變部位、測量outcome及時間點與後續治療，為可測試的研究設計框架而非驗證的選擇規則。",
+          "主要限制：outcome異質性高、不良事件報告不完整、共同介入措施描述不清，未進行de novo meta-analysis或正式確定性評級。"
+        ],
+        "relevance": 4,
+        "reason": "鼻整形文獻回顧與方法論框架，有助臨床決策與研究設計，但非直接手術技巧或新技術。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-11T11:16:42Z",
+        "basis": "abstract"
+      }
+    },
     {
       "pmid": "43155219",
       "title": "Can Generative AI Visually Represent Patient-expressed Aesthetic Goals As Rhinoplasty Outcome Simulations? A Plastic Surgeon-based Feasibility Evaluation.",
@@ -1865,7 +1989,7 @@
       "added_at": "2026-11-11T01:37:05Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-11T01:37:08Z",
+      "oa_checked_at": "2026-12-11T11:16:27Z",
       "summary_zh": {
         "headline": "美容鼻整形術後三個月鼻腔功能改善，PNIF 與 NOSE 評分均顯著提升。",
         "points": [
@@ -1910,7 +2034,7 @@
       "added_at": "2026-11-11T01:37:05Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-11T01:37:08Z",
+      "oa_checked_at": "2026-12-11T11:16:27Z",
       "summary_zh": {
         "headline": "乳房體積測量：3D表面影像系統低估MRI測量值約210cc",
         "points": [
