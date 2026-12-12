@@ -1,6 +1,47 @@
 {
-  "generated_at": "2026-12-11T11:16:42Z",
+  "generated_at": "2026-12-12T11:38:45Z",
   "articles": [
+    {
+      "pmid": "43171021",
+      "title": "Fuchs Lip Flip: A New Surgical Technique for Lip Enhancement Using a Modified Double V-Y Approach.",
+      "journal": "APS",
+      "journal_full": "Aesthetic plastic surgery",
+      "pub_date": "2026-12-11",
+      "abstract": "BACKGROUND: Lip enhancement is a common procedure in facial aesthetic surgery, with full, voluminous lips associated with youth and attractiveness. While multiple techniques exist, advancements in anatomy and surgical methods offer improved outcomes. We present a modified double V-Y approach, the Fuchs lip flip.\n\nMETHODS: A retrospective study included 18 female patients aged 25-45 years who underwent the Fuchs lip flip. Standardized preoperative photographs and caliper measurements documented philtral height and upper vermilion projection. The procedure was performed under local anesthesia through a double V mucosal incision, creation of a V-Y advancement flap, and superficial musculoaponeurotic system (SMAS) suspension to the pyriform ligament. Resorbable sutures were used for closure. Postoperative care included cooling, anti-edematous therapy, and lip exercises.\n\nRESULTS: Postoperative swelling and numbness were transient and resolved within three months in all patients. No infections, asymmetry, or neuroma formation were observed. Minor secondary corrections were required in three cases. Objective caliper measurements confirmed increased upper vermilion height and slight reduction in philtral column length, consistent with improved lip projection. Scars were hidden intraorally, with no hypertrophic or keloid formation. Patient satisfaction was high, with over 70% reporting complete or exceptional satisfaction. Mean follow-up was 18 months, with no patients lost to follow-up.\n\nCONCLUSION: The Fuchs lip flip is a reliable, minimally invasive technique for lip augmentation, providing aesthetically pleasing results with minimal complications, no visible scarring and enhancing upper lip height and vermilion projection. New Surgical Technique developed using a modified double V-Y advancement combined with SMAS and supra-SMAS tissue rearrangement. Successful clinical results: The procedure was successfully performed with no major complications such as painful neuromas, cysts, infections, or asymmetry. High patient satisfaction and minimal invasiveness LEVEL OF EVIDENCE V: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "doi": "10.1007/s00266-026-06475-x",
+      "authors": [
+        "Fuchs N",
+        "Pavljak L",
+        "Mance M",
+        "Cvjetičanin B"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "rejuv"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171021/",
+      "added_at": "2026-12-12T11:38:37Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-12T11:38:40Z",
+      "summary_zh": {
+        "headline": "Fuchs lip flip 雙V-Y進階法可安全增厚上唇，18例患者滿意度高且併發症少。",
+        "points": [
+          "回顧性研究，18名25-45歲女性患者，平均追蹤18個月，無患者失追蹤。",
+          "術式結合雙V黏膜切口、V-Y進階瓣膜與SMAS懸吊至梨狀韌帶，局部麻醉下進行。",
+          "術後腫脹與感覺異常於3個月內消退，無感染、不對稱或神經瘤；70%患者滿意度完全或優異；疤痕隱藏於口內。",
+          "卡尺測量證實上唇vermilion高度增加、唇柱長度輕微減少，3例需次級修正。"
+        ],
+        "relevance": 3,
+        "reason": "唇部美容屬年輕化範疇但非主要焦點；新術式有臨床價值但樣本小、證據等級V。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-12T11:38:45Z",
+        "basis": "abstract"
+      }
+    },
     {
       "pmid": "43167137",
       "title": "Hyaluronic acid versus chlorhexidine mouthwashes as adjuvants to non-surgical peri-implant mucositis therapy: randomized clinical trial.",
@@ -1948,7 +1989,7 @@
       "added_at": "2026-11-12T02:37:09Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-12T02:37:12Z",
+      "oa_checked_at": "2026-12-12T11:38:40Z",
       "summary_zh": {
         "headline": "Drawer genioplasty 比 U-shaped osteotomy 更能保留口底支撐與頸部輪廓，適用於美容性下頦縮短。",
         "points": [
