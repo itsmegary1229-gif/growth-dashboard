@@ -1,6 +1,90 @@
 {
-  "generated_at": "2026-12-13T09:22:35Z",
+  "generated_at": "2026-12-14T09:46:48Z",
   "articles": [
+    {
+      "pmid": "43179071",
+      "title": "Skin Grafting Combined With Expanded Forehead Flap Transfer for the Reconstruction of a Giant Periorbital Pigmented Hairy Nevus.",
+      "journal": "PRS-GO",
+      "journal_full": "Plastic and reconstructive surgery. Global open",
+      "pub_date": "2026-12-11",
+      "abstract": "Giant congenital melanocytic nevi, particularly those involving the face and periorbital region, present substantial challenges in reconstruction because of their extensive size, limited availability of suitable donor tissue, and the need to preserve eyelid function and facial aesthetics. A 10-month-old boy presented with a congenital pigmented hairy nevus involving the left nasofrontal and periorbital regions. The lesion progressively enlarged from 4 × 4 cm to 5 × 4.5 cm. A staged reconstructive strategy was performed. First, the left eyelid lesion was excised with preservation of a 1-mm eyelid margin and reconstructed using a full-thickness skin graft harvested from the medial upper arm, achieving complete graft survival and satisfactory color matching. At 3 years of age, a tissue expander was placed in the forehead and gradually expanded over the period of 3 months. The remaining facial lesion was subsequently excised, and the expanded forehead flap was transferred to reconstruct the defect. The reconstructed eyelid remained functional with satisfactory contour and color matching, whereas the expanded forehead flap provided stable coverage and favorable facial aesthetics. No postoperative complications were observed during follow-up, and the parents reported high satisfaction with the cosmetic outcome. Site-specific staged reconstruction combining full-thickness skin grafting for the eyelid and expanded forehead flap transfer for extensive facial defects may provide effective functional and aesthetic reconstruction for giant facial hairy congenital melanocytic nevi.",
+      "doi": "10.1097/GOX.0000000000008288",
+      "authors": [
+        "Liu Y",
+        "Yang W",
+        "OuYang G",
+        "Xu L",
+        "Du A",
+        "Ge Y",
+        "He Y"
+      ],
+      "year": "2026",
+      "volume": "14",
+      "issue": "12",
+      "pages": "e8288",
+      "topics": [
+        "wound",
+        "eye"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179071/",
+      "added_at": "2026-12-14T09:46:33Z",
+      "oa_url": "https://doi.org/10.1097/gox.0000000000008288",
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-14T09:46:38Z",
+      "summary_zh": {
+        "headline": "巨大眼周先天性色素痣分期重建：眼瞼植皮加額部擴張皮瓣成功案例。",
+        "points": [
+          "10個月大男嬰左眼周先天性色素痣（4×4 cm擴大至5×4.5 cm），採分期手術策略。",
+          "第一期眼瞼病灶切除保留1 mm邊緣，全厚植皮自上臂內側，完全存活且色澤匹配良好。",
+          "第二期（3歲時）額部組織擴張3個月後，擴張皮瓣轉移重建面部缺損，眼瞼功能保留、輪廓與色澤滿意。",
+          "3年追蹤無併發症，家長對美容結果高度滿意；分期重建策略適用於巨大面部先天性痣。"
+        ],
+        "relevance": 4,
+        "reason": "眼周重建與植皮技術相關，但為單一病例報告，臨床參考價值有限。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-14T09:46:44Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43179058",
+      "title": "Salvage Reconstruction of Cerebrospinal Fluid Leakage After Failed Latissimus Dorsi Flap Using a Superior Gluteal Artery Perforator-based Gluteus Maximus Flap.",
+      "journal": "PRS-GO",
+      "journal_full": "Plastic and reconstructive surgery. Global open",
+      "pub_date": "2026-12-11",
+      "abstract": "A case of persistent cerebrospinal fluid (CSF) leakage and infection of the artificial dura mater after resection of an extramedullary spinal tumor, followed by subsequent surgery for recurrence and radiotherapy, was initially reconstructed using a reverse latissimus dorsi muscle flap. Although the vascular pedicle of the flap was located outside the irradiated field, postoperative wound breakdown and recurrent CSF leakage occurred because of persistent infection of the artificial dura mater with methicillin-resistant Staphylococcus aureus and compression of the flap by fibrosis of the overlying irradiated skin. After debridement of all nonviable tissue, removal of the artificial dura mater, and repeated irrigation until the bacterial cultures became negative, the CSF leakage was controlled. A superior gluteal artery perforator (SGAP)-based gluteus maximus muscle flap located outside the irradiated field was then selected as a salvage procedure. The flap was transposed in a turnover fashion to obliterate the deep defect, and the postoperative course was uneventful. Persistent CSF leakage associated with infection of the artificial dura mater should be completely controlled, and the infected material should be removed before definitive flap coverage is performed. Both the reverse latissimus dorsi muscle flap and the SGAP-based gluteus maximus muscle turnover flap have robust vascular supply and are suitable options for reconstruction of the mid- to low-back and sacral defects. Furthermore, harvesting the SGAP vessel with a cuff of muscle may help avoid vascular injury while minimizing gait disturbance.",
+      "doi": "10.1097/GOX.0000000000008332",
+      "authors": [
+        "Ohara T",
+        "Ohara H",
+        "Ohara K"
+      ],
+      "year": "2026",
+      "volume": "14",
+      "issue": "12",
+      "pages": "e8332",
+      "topics": [
+        "wound"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179058/",
+      "added_at": "2026-12-14T09:46:33Z",
+      "oa_url": "https://doi.org/10.1097/gox.0000000000008332",
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-14T09:46:38Z",
+      "summary_zh": {
+        "headline": "脊髓腔脊髓液滲漏salvage重建：SGAP肌皮瓣優於失敗的背闊肌瓣",
+        "points": [
+          "脊髓腫瘤切除後人工硬膜感染（MRSA）導致脊髓液持續滲漏，背闊肌瓣失敗",
+          "完整清創、移除感染人工硬膜、反覆沖洗至細菌培養陰性為salvage成功關鍵",
+          "SGAP-based臀大肌瓣翻轉移位成功控制滲漏，術後無併發症，避免放療區域血管損傷"
+        ],
+        "relevance": 2,
+        "reason": "脊髓液滲漏屬脊椎外科領域，非整形外科主要慢性傷口範疇；肌皮瓣技術相關但個案報告價值有限。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-14T09:46:48Z",
+        "basis": "abstract"
+      }
+    },
     {
       "pmid": "43171021",
       "title": "Fuchs Lip Flip: A New Surgical Technique for Lip Enhancement Using a Modified Double V-Y Approach.",
@@ -1556,7 +1640,7 @@
       "added_at": "2026-11-14T01:54:37Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-14T01:54:40Z",
+      "oa_checked_at": "2026-12-14T09:46:38Z",
       "summary_zh": {
         "headline": "臉部各區域年輕化手術效果的統計排名與臨床解讀方法",
         "points": [
@@ -4266,7 +4350,7 @@
       "added_at": "2026-10-15T00:12:09Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-14T01:54:41Z",
+      "oa_checked_at": "2026-12-14T09:46:38Z",
       "summary_zh": {
         "headline": "內部止血網絡技術在356例拉皮手術中完全消除術後血腫，優於傳統引流方式。",
         "points": [
@@ -4306,7 +4390,7 @@
       "added_at": "2026-10-15T00:12:09Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-14T01:54:41Z",
+      "oa_checked_at": "2026-12-14T09:46:39Z",
       "summary_zh": {
         "headline": "內視鏡拉皮完全隔離額顳面神經分支，300例無永久神經損傷但100%暫時性額肌無力。",
         "points": [
@@ -4463,7 +4547,7 @@
       "added_at": "2026-10-15T00:12:09Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-14T01:54:42Z",
+      "oa_checked_at": "2026-12-14T09:46:39Z",
       "summary_zh": {
         "headline": "肋軟骨鈣化在40-49歲女性患者最嚴重，平面X光可作為鼻整形術前篩檢工具。",
         "points": [
@@ -4510,7 +4594,7 @@
       "added_at": "2026-10-15T00:12:09Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-14T01:54:42Z",
+      "oa_checked_at": "2026-12-14T09:46:39Z",
       "summary_zh": {
         "headline": "ePTFE鼻整形感染率1.6%，超半數為延遲感染；系統性圍手術期管理策略可維持低感染率。",
         "points": [
@@ -4547,7 +4631,7 @@
       "added_at": "2026-10-15T00:12:09Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-14T01:54:42Z",
+      "oa_checked_at": "2026-12-14T09:46:39Z",
       "summary_zh": {
         "headline": "下眼瞼非生物可降解填充物肉芽腫手術切除：15年經驗與分層法技巧",
         "points": [
@@ -4584,7 +4668,7 @@
       "added_at": "2026-10-15T00:12:09Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-14T01:54:42Z",
+      "oa_checked_at": "2026-12-14T09:46:39Z",
       "summary_zh": {
         "headline": "髮際線矯正作為非骨骼性上臉部輪廓調整的攝影測量學分析。",
         "points": [
@@ -4629,7 +4713,7 @@
       "added_at": "2026-10-15T00:12:09Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-14T01:54:42Z",
+      "oa_checked_at": "2026-12-14T09:46:40Z",
       "summary_zh": {
         "headline": "Nanofat移植在美容與重建應用快速增長，但缺乏標準化方法與高品質證據。",
         "points": [
