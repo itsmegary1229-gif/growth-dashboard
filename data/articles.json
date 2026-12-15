@@ -1,6 +1,171 @@
 {
-  "generated_at": "2026-12-14T09:46:48Z",
+  "generated_at": "2026-12-15T15:53:02Z",
   "articles": [
+    {
+      "pmid": "43187777",
+      "title": "Structural Narrowing Revision for Overly Wide Upper Eyelid Creases with Pretarsal Fullness: Morphologic Outcomes in East Asian Patients.",
+      "journal": "APS",
+      "journal_full": "Aesthetic plastic surgery",
+      "pub_date": "2026-12-14",
+      "abstract": "BACKGROUND: Revision of an overly wide upper eyelid crease with pretarsal fullness is difficult because visible width reflects the closed-eye crease position, eyelid-margin position, and dynamic soft-tissue coverage.\n\nMETHODS: This retrospective case series included 60 East Asian patients (116 eyelids) treated by one surgeon from January 2023 through October 2025. The endpoint was the last eligible follow-up with paired, measurable standardized photographs. Outcomes included standardized anatomic and apparent crease heights (sACH and sApCH), pretarsal exposure area index (PEAI), margin reflex distance 1 (MRD1), and three ordinal clinical scores. Inference accounted for clustering of eyelids within patients.\n\nRESULTS: Mean follow-up was 15.7 ± 4.0 months. Mean reductions were 0.239 for sACH (95% CI, 0.209-0.271), 0.160 for sApCH (95% CI, 0.142-0.178), and 0.175 for PEAI (95% CI, 0.157-0.195); MRD1 increased by 0.766 mm (95% CI, 0.609-0.933 mm; all P< 0.001). Reductions in sApCH and PEAI were strongly correlated (Spearman ρ = 0.885; 95% CI, 0.808-0.927). Greater sACH reduction and higher baseline sApCH were independently associated with greater sApCH reduction. Sensitivity analyses were consistent. No hematoma, infection, persistent lagophthalmos, or multiple creases were observed.\n\nCONCLUSIONS: Structural narrowing revision was associated with concordant reductions in the height and area of the visible pretarsal compartment and improved eyelid-margin position. The sApCH-PEAI association represents morphologic concordance, not causal mediation.\n\nLEVEL OF EVIDENCE IV: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors. www.springer.com/00266.",
+      "doi": "10.1007/s00266-026-06495-7",
+      "authors": [
+        "Lv Y",
+        "Fang T"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "eye"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187777/",
+      "added_at": "2026-12-15T15:52:41Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-15T15:52:44Z",
+      "summary_zh": {
+        "headline": "上眼瞼摺痕過寬伴眼瞼板前飽滿的結構性縮窄修正術在東亞患者的形態學成果",
+        "points": [
+          "回顧性病例系列，60名東亞患者116眼，平均追蹤15.7個月；標準化解剖摺痕高度、表觀摺痕高度、眼瞼板前暴露面積指數均顯著降低（P<0.001）",
+          "表觀摺痕高度與眼瞼板前暴露面積指數高度相關（Spearman ρ=0.885），提示形態學一致性而非因果關係",
+          "邊際反射距離增加0.766 mm，未觀察到血腫、感染、持續性兔眼症或多重摺痕等併發症",
+          "限制：單一術者、回顧性設計、東亞患者特定族群，無對照組比較"
+        ],
+        "relevance": 5,
+        "reason": "直接針對上眼瞼整形的常見修正問題，提供量化的形態學評估指標與臨床安全性數據。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-15T15:52:50Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43187775",
+      "title": "Development and Reliability Assessment of 5-Point Photonumeric Periorbital Aging Scales for Chinese Populations.",
+      "journal": "APS",
+      "journal_full": "Aesthetic plastic surgery",
+      "pub_date": "2026-12-14",
+      "abstract": "BACKGROUND: Periorbital aging is a highly visible manifestation of facial aging, encompassing volume loss, pigmentation changes, and wrinkle formation. Even subtle alterations can markedly affect perceived aesthetics and emotional expression, yet standardized assessment tools tailored to Chinese anatomy remain limited.\n\nOBJECTIVE: To develop four 5-point photonumeric scales assessing periorbital volume deficiency, pigmentation, wrinkles, and composite aging in Chinese subjects and to evaluate their inter- and intra-rater reliability in digital and live evaluations.\n\nMETHODS: Standardized photographs from 160 Chinese subjects were assessed by Chinese and international aesthetic experts (n = 13), with scale-specific subsets of 90-100 subjects. Ratings were repeated after a two-week washout. Live validation was performed in 95 subjects (69 females, 26 males) by an independent panel of seven experts who did not participate in the digital rating. All raters underwent standardized training.\n\nRESULTS: Digital validation demonstrated substantial to almost perfect inter-rater reliability, with ICC values of 0.73 for volume deficiency, 0.73-0.74 for pigmentation, 0.85-0.86 for wrinkles, and 0.86-0.87 for composite aging across the two rating sessions; weighted kappa values were comparable. Intra-rater reliability was excellent (mean ICC 0.83-0.90). Live validation confirmed these findings, with inter-rater ICC values ranging from 0.68 to 0.80 and excellent test-retest reproducibility (mean ICC 0.78-0.86).\n\nCONCLUSION: These periorbital aging scales demonstrate robust inter- and intra-rater reliability in digital and live settings. While comprehensive validity testing, including convergent validity, known-group comparisons, and responsiveness to change, remains to be established in future studies, the scales provide standardized, highly reproducible tools for the assessment of periorbital aging in Chinese populations.\n\nLEVEL OF EVIDENCE III: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "doi": "10.1007/s00266-026-06494-8",
+      "authors": [
+        "Hong WJ",
+        "Zhu Z",
+        "Wang L",
+        "Cai W",
+        "Zhao Q",
+        "Alfertshofer M",
+        "Barbarino S",
+        "Pooth R",
+        "Zhao HY",
+        "Luo SK"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "eye"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187775/",
+      "added_at": "2026-12-15T15:52:41Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-15T15:52:44Z",
+      "summary_zh": {
+        "headline": "開發中國人眼周老化評分量表，數位與現場評估均具良好信度。",
+        "points": [
+          "開發4項5點量表評估眼周體積缺陷、色素沉著、皺紋與複合老化，160名中國受試者、13位評估者參與數位驗證",
+          "數位評估ICC值：體積缺陷0.73、色素沉著0.73-0.74、皺紋0.85-0.86、複合老化0.86-0.87；評估者內信度優異（ICC 0.83-0.90）",
+          "現場驗證95名受試者（69女26男），獨立7位評估者確認結果，ICC值0.68-0.80，重測信度優異（ICC 0.78-0.86）",
+          "研究限制：尚未進行收斂效度、已知群體比較與反應性測試，需後續研究補充"
+        ],
+        "relevance": 4,
+        "reason": "眼周老化評估工具對臨床決策有幫助，但主要貢獻在量表開發與信度驗證，非手術技巧或治療方法。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-15T15:52:54Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43187767",
+      "title": "CT-Based Morphometric Analysis of Upper Lateral Cartilage in Tension Nose Deformity.",
+      "journal": "APS",
+      "journal_full": "Aesthetic plastic surgery",
+      "pub_date": "2026-12-14",
+      "abstract": "BACKGROUND: Upper lateral cartilage (ULC) morphology is clinically relevant for middle-vault support, yet objective CT-based quantification in tension nose deformity is limited. We aimed to quantify ULC morphometrics on computed tomography (CT) using a standardized sagittal \"footprint\" method in tension nose deformity versus controls and to test associations with nasal projection, bony vault dimensions, and septal subunit areas.\n\nMETHODS: Thin-slice preoperative CT scans of adult septorhinoplasty candidates (January 2023-April 2026) were retrospectively analyzed. Using multiplanar reconstruction, the ULC caudal/free edge was identified on coronal images and transferred to the sagittal plane. The CT-derived sagittal ULC footprint area was traced on the sagittal image, with maximal craniocaudal length and anteroposterior width recorded. Septal cartilage, perpendicular plate, vomer, and total septal areas were traced on sagittal maximum intensity projection images. Group comparisons, Spearman correlations, and multivariable regression were performed.\n\nRESULTS: One hundred forty-three patients were included (72 tension, 71 controls; mean age 33.4 ± 11.3 years; 54.5% male). ULC footprint area did not differ significantly between tension and non-tension groups (2.12 ± 0.29 vs. 2.05 ± 0.23 cm2; p = 0.093). Tension noses demonstrated greater projection, nasal bone length, frontal process length, planned dorsal resection, and larger septal cartilage, vomer, and total septal areas. ULC footprint area correlated with projection (ρ = 0.547), nasal bone length (ρ = 0.317), frontal process length (ρ = 0.300), and total septal area (ρ = 0.523) (all p < 0.001). In adjusted regression, tension nose status was not independently associated with ULC footprint area (p = 0.459); sex (p = 0.003) and nasal projection (p = 0.021) remained significant predictors.\n\nCONCLUSIONS: CT-derived sagittal ULC footprint morphometry tracks septal and bony framework dimensions, but ULC footprint area is not independently associated with tension nose deformity. Surgical planning should prioritize clinical assessment, the magnitude of intended dorsal lowering, and strategies to preserve the middle vault.\n\nLEVEL OF EVIDENCE IV: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "doi": "10.1007/s00266-026-06519-2",
+      "authors": [
+        "Uzunoğlu E",
+        "Uzun T"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "nose"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187767/",
+      "added_at": "2026-12-15T15:52:41Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-15T15:52:44Z",
+      "summary_zh": {
+        "headline": "CT測量上外側軟骨面積無法獨立預測張力鼻畸形，應重視臨床評估與中間穹隆保護。",
+        "points": [
+          "回顧性分析143名患者（張力鼻72例、對照71例），使用矢狀面「足跡」法量化上外側軟骨面積。",
+          "張力鼻組與對照組上外側軟骨面積無顯著差異（2.12 vs 2.05 cm²，p=0.093），多變量迴歸後張力鼻狀態非獨立預測因子（p=0.459）。",
+          "上外側軟骨面積與鼻突出度（ρ=0.547）、鼻骨長度（ρ=0.317）、中隔面積（ρ=0.523）相關，但性別與鼻突出度為獨立預測因子。",
+          "研究為回顧性設計、單一機構、證據等級IV，建議手術規劃應優先考慮臨床評估與中間穹隆保護策略。"
+        ],
+        "relevance": 4,
+        "reason": "屬鼻整形主題，提供張力鼻畸形的影像學量化方法與手術規劃指引，但為描述性研究、臨床應用價值中等。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-15T15:52:58Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43184410",
+      "title": "A Novel Approach to Osteotomy in Rhinoplasty: Reverse Lateral Osteotomy as an Alternative to Traditional Lateral Osteotomy.",
+      "journal": "PRS",
+      "journal_full": "Plastic and reconstructive surgery",
+      "pub_date": "2026-12-14",
+      "abstract": "BACKGROUND: Lateral osteotomy is essential for bony vault correction in rhinoplasty, but conventional techniques may provide limited vector control in markedly deviated or asymmetric noses. We developed the reverse lateral osteotomy to facilitate controlled mobilization and midline realignment of the bony vault.\n\nMETHODS: A retrospective review was performed of 44 patients who underwent rhinoplasty using the reverse lateral osteotomy technique between January 2021 and December 2024. The cohort included 37 females and 7 males with a mean age of 28.6 years. Thirty-three patients underwent primary rhinoplasty and 11 underwent revision rhinoplasty. Osteotomy planning involved a conventional osteotomy on the deviated side and a reverse lateral osteotomy on the contralateral side. Clinical outcomes were assessed through standardized postoperative photography and patient-reported satisfaction using a 5-point Likert scale at 12 months.\n\nRESULTS: All procedures were completed successfully without intraoperative complications. No cases of uncontrolled fracture, open roof deformity, postoperative instability, or revision related to osteotomy failure were observed. Mild edema and ecchymosis resolved within 10-14 days. At 1 year, 39 patients (88.6%) rated their outcomes as \"very good\" and 5 patients (11.4%) as \"good.\" The mean satisfaction score was 4.89 ± 0.32, significantly higher than the neutral midpoint value of 3 (p < 0.001).\n\nCONCLUSION: Reverse lateral osteotomy is a safe, reproducible, and effective technique that enhances control of nasal bone mobilization and facilitates accurate correction of dorsal deviation. The technique demonstrated excellent clinical outcomes and high patient satisfaction, particularly in challenging primary and revision rhinoplasty cases.Level of Evidence: IV.",
+      "doi": "10.1097/PRS.0000000000013656",
+      "authors": [
+        "Sahin U",
+        "Cinar F",
+        "Sadikoğlu F"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "nose"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184410/",
+      "added_at": "2026-12-15T15:52:41Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-15T15:52:44Z",
+      "summary_zh": {
+        "headline": "反向外側骨切術改善鼻骨偏曲矯正的控制性，44例患者滿意度達88.6%。",
+        "points": [
+          "回顧性研究44例患者（33例初次、11例修復手術），平均年齡28.6歲，採用反向外側骨切術搭配傳統骨切術進行不對稱鼻骨矯正。",
+          "術後無骨折失控、open roof deformity、不穩定或骨切失敗需修復的併發症；輕度水腫瘀斑於10-14天內消退。",
+          "12個月隨訪：39例（88.6%）評為「非常滿意」，5例（11.4%）評為「滿意」，平均滿意度4.89±0.32，顯著高於中立值3（p<0.001）。",
+          "證據等級IV，樣本數中等，缺乏對照組與客觀測量指標（如CT或3D影像分析）的比較。"
+        ],
+        "relevance": 4,
+        "reason": "屬鼻整形主題，提出新型骨切技術改善偏曲鼻矯正，臨床結果良好，但缺乏對照組比較，實用價值中等。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-15T15:53:02Z",
+        "basis": "abstract"
+      }
+    },
     {
       "pmid": "43179071",
       "title": "Skin Grafting Combined With Expanded Forehead Flap Transfer for the Reconstruction of a Giant Periorbital Pigmented Hairy Nevus.",
@@ -4311,7 +4476,7 @@
       "added_at": "2026-10-15T23:58:37Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-15T01:26:51Z",
+      "oa_checked_at": "2026-12-15T15:52:44Z",
       "summary_zh": {
         "headline": "患者專用植入物輔助微創正顎手術在高難度病例中仍能維持準確度",
         "points": [
