@@ -1,6 +1,48 @@
 {
-  "generated_at": "2026-12-15T15:53:02Z",
+  "generated_at": "2026-12-16T09:40:04Z",
   "articles": [
+    {
+      "pmid": "43193169",
+      "title": "Ultrasonic Rhinosculpture: Clinical Experience and Cone-beam CT Assessment of One-year Nasal Bone Thickness Changes.",
+      "journal": "ASJ",
+      "journal_full": "Aesthetic surgery journal",
+      "pub_date": "2026-12-15",
+      "abstract": "BACKGROUND: Nasal bony vault management remains challenging. Conventional osteotomy-based techniques rely on fracture-mediated mobilization and provide limited control over bone thickness, rigidity, and contour. Piezoelectric ultrasonic instrumentation enables progressive bone thinning, contour modification, and modulation of bony vault rigidity, alone or with osteotomies.\n\nOBJECTIVES: We describe clinical experience with ultrasonic rhinosculpture (URS) and quantify one-year postoperative changes in nasal bone thickness using cone-beam computed tomography (CBCT).\n\nMETHODS: A retrospective series of 676 rhinoplasty procedures with URS from 2017 to 2024 was analyzed. A prospective cohort of 40 primary rhinoplasty patients underwent preoperative and one-year postoperative CBCT. Nasal bone thickness was measured bilaterally at six anatomical points. Findings were stratified by surgical subgroup before pooled analysis.\n\nRESULTS: In the clinical series, complete osteotomies were performed in 59 of 462 primary cases (12.8%) and 4 of 214 secondary cases (1.9%); 98.1% of secondary rhinoplasties were managed without complete osteotomies. In the radiologic cohort, nasal bone thickness decreased significantly at all points at one year (P < 0.001). The greatest reduction involved the anterior lateral keystone area (approximately 46% bilaterally), with moderate reductions at the upper lateral wall and smaller reductions at the mid-lateral wall.\n\nCONCLUSIONS: URS enables versatile bony vault modification through progressive bone thinning and contour reshaping, applicable alone or with partial or complete osteotomies. CBCT demonstrated persistent one-year reductions in nasal bone thickness, most pronounced at the anterior lateral keystone area. Within the study limitations, URS appears a useful adjunct for individualized management of the nasal bony pyramid.",
+      "doi": "10.1093/asj/sjag278",
+      "authors": [
+        "Zholtikov V",
+        "Lebedeva Y",
+        "Ouerghi R",
+        "Abdulmalek AM",
+        "Gerbault O"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "nose"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193169/",
+      "added_at": "2026-12-16T09:39:55Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-16T09:39:58Z",
+      "summary_zh": {
+        "headline": "超音波鼻骨雕刻術可逐步減薄鼻骨，一年後厚度減少幅度最大達46%。",
+        "points": [
+          "676例鼻整形手術回顧性分析，40例前瞻性隊列進行術前及術後一年CBCT追蹤；次級鼻整形98.1%無需完全截骨。",
+          "鼻骨厚度於術後一年全部測量點均顯著下降（P<0.001），前外側keystone區域減少最多約46%，上外側壁中度減少。",
+          "超音波鼻骨雕刻術可單獨或搭配部分/完全截骨進行，提供漸進式骨減薄與輪廓重塑，特別適用於次級鼻整形。",
+          "研究限制未詳述，長期骨厚度穩定性與臨床美學結果需進一步驗證。"
+        ],
+        "relevance": 5,
+        "reason": "直接介紹鼻骨雕刻新技術、量化骨厚度變化、改變截骨策略，對鼻整形臨床決策有重要影響。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-16T09:40:04Z",
+        "basis": "abstract"
+      }
+    },
     {
       "pmid": "43187777",
       "title": "Structural Narrowing Revision for Overly Wide Upper Eyelid Creases with Pretarsal Fullness: Morphologic Outcomes in East Asian Patients.",
@@ -4311,7 +4353,7 @@
       "added_at": "2026-10-17T00:04:24Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-16T01:29:44Z",
+      "oa_checked_at": "2026-12-16T09:39:59Z",
       "summary_zh": {
         "headline": "Hemostatic net 在頸面部拉皮中減少血腫風險 93%，但證據多來自非隨機對照研究。",
         "points": [
@@ -4352,7 +4394,7 @@
       "added_at": "2026-10-17T00:04:24Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-16T01:29:44Z",
+      "oa_checked_at": "2026-12-16T09:39:59Z",
       "summary_zh": {
         "headline": "3歲前手術矯正先天性眼瞼下垂可改善屈光參數恢復，3歲後效果不顯著。",
         "points": [
@@ -4395,7 +4437,7 @@
       "added_at": "2026-10-17T00:04:24Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-16T01:29:44Z",
+      "oa_checked_at": "2026-12-16T09:39:59Z",
       "summary_zh": {
         "headline": "焦慮憂鬱症患者功能性鼻整形滿意度較低、修訂率高；美容性鼻整形無顯著差異。",
         "points": [
