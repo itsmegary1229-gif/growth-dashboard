@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-17T01:59:34Z",
+  "generated_at": "2026-12-18T01:06:32Z",
   "articles": [
+    {
+      "pmid": "43199629",
+      "title": "Long-Term Transcolumellar Scar Outcomes After Open Rhinoplasty: Suture Material and Photograph-Based Nasal Skin Thickness Classification.",
+      "journal": "APS",
+      "journal_full": "Aesthetic plastic surgery",
+      "pub_date": "2026-12-16",
+      "abstract": "OBJECTIVE: To compare long-term transcolumellar scar outcomes between two suture materials and to identify patient-related factors associated with scar appearance at 12 months.\n\nMETHODS: This retrospective study included 71 patients who underwent open rhinoplasty with a transcolumellar incision and completed a minimum 12-month follow-up. Scar assessment was performed on standardized basal and lateral photographs obtained at the 12th postoperative month, using the four-component columellar scar rating scale reported by Erol et al. (pigmentation, notching, level difference, overall appearance; total 0-6, higher scores indicating better quality), together with a global scar noticeability score (1 = very poor, 5 = not noticeable). Ratings were made by a single observer blinded to suture material on two occasions one month apart, and intra-rater reliability was assessed using intraclass correlation coefficients (ICC). Comparisons between nonabsorbable polypropylene and rapidly absorbable polyglactin 910 were performed using the Mann-Whitney U test. Multivariable ordinal logistic regression models were constructed to evaluate the independent associations of suture material, photograph-based nasal skin thickness classification, and Fitzpatrick skin type with scar outcomes.\n\nRESULTS: Intra-rater reliability was moderate for the composite total scar score (ICC(3,1) = 0.504; ICC(3,2) = 0.670) and good for scar noticeability (ICC(3,1) = 0.783; ICC(3,2) = 0.879). No significant differences were observed between suture materials in terms of the 12-month mean total scar score (p = 0.323) or scar noticeability (p = 0.215). In multivariable analysis, suture material was not independently associated with either outcome. In the photograph-based classification, the thin-skin category was associated with lower odds of favorable scar noticeability than the thick-skin category (OR = 0.11, p = 0.013).\n\nCONCLUSION: Suture material was not independently associated with long-term transcolumellar scar outcomes following open rhinoplasty. In contrast, photographically classified nasal skin thickness was associated with observer-rated scar quality and noticeability at 12 months. These exploratory findings should be validated using prospective direct clinical or objective skin thickness measurements.\n\nLEVEL OF EVIDENCE IV: This journal requires that authors assign a level of evidence to each article. For a full description of these Evidence-Based Medicine ratings, please refer to the Table of Contents or the online Instructions to Authors www.springer.com/00266 .",
+      "doi": "10.1007/s00266-026-06500-z",
+      "authors": [
+        "Karataş HA"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "nose"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199629/",
+      "added_at": "2026-12-18T01:06:21Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-18T01:06:26Z",
+      "summary_zh": {
+        "headline": "開放式鼻整形的經柱疤痕結果與縫線材料無關，但皮膚厚度影響顯著。",
+        "points": [
+          "71名患者12個月追蹤，比較不可吸收聚丙烯與快速吸收聚乳酸910縫線，兩者疤痕評分無顯著差異（p=0.323）。",
+          "疤痕評估使用Erol四項評分量表（色素沉著、缺口、高度差、整體外觀）與全局可見度評分，觀察者內信度中等至良好（ICC 0.504-0.879）。",
+          "多變量分析顯示縫線材料與疤痕結果無獨立相關性，但攝影分類的薄皮膚患者疤痕可見度較差（OR=0.11, p=0.013）。",
+          "研究為回溯性設計，建議用前瞻性研究與客觀皮膚厚度測量驗證結果。"
+        ],
+        "relevance": 4,
+        "reason": "直接涉及開放式鼻整形的經柱疤痕管理與縫線選擇，對鼻整形臨床決策有實用參考價值。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-18T01:06:32Z",
+        "basis": "abstract"
+      }
+    },
     {
       "pmid": "43193641",
       "title": "Upper Blepharoplasty with Spherical Orbital Fat Flap Folding technique for Correcting Multiple Eyelid Folds and Superior Fossa Depression.",
