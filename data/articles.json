@@ -1,6 +1,122 @@
 {
-  "generated_at": "2026-12-18T01:06:32Z",
+  "generated_at": "2026-12-19T00:58:15Z",
   "articles": [
+    {
+      "pmid": "43208693",
+      "title": "Upright Computed Tomography Reveals Posture-dependent Inferior Extension of the Lid-Cheek Junction: Implications for Lower Eyelid Rejuvenation.",
+      "journal": "PRS-GO",
+      "journal_full": "Plastic and reconstructive surgery. Global open",
+      "pub_date": "2026-12-17",
+      "abstract": "Lower eyelid fat herniation is evaluated clinically in the upright position, whereas conventional computed tomography (CT) and intraoperative assessment are typically performed supine. Posture-dependent changes in lid-cheek junction morphology remain insufficiently characterized. A 52-year-old woman with bilateral lower eyelid fat herniation underwent upright and supine CT before transconjunctival fat removal and upright CT postoperatively. Oblique multiplanar reconstruction images were manually aligned using stable craniofacial bony landmarks. Representative measurements assessed inferior descent of the lid-cheek junction below the orbital rim level and anterior soft-tissue projection. Preoperative upright CT demonstrated greater caudal extension of the lid-cheek junction than supine CT. Inferior descent below the orbital rim level decreased from 4.7 mm upright to 1.6 mm supine, whereas anterior projection decreased from 13.2 to 11.7 mm. Postoperative upright CT demonstrated the reduction of both inferior descent and anterior projection after transconjunctival fat removal. This case suggests that lower eyelid morphology under physiologic upright conditions may involve gravity-dependent inferior extension of the lid-cheek junction beyond what is appreciated with conventional supine imaging. Upright CT may provide hypothesis-generating anatomical information for future quantitative studies of lower eyelid rejuvenation.",
+      "doi": "10.1097/GOX.0000000000008327",
+      "authors": [
+        "Matayoshi H"
+      ],
+      "year": "2026",
+      "volume": "14",
+      "issue": "12",
+      "pages": "e8327",
+      "topics": [
+        "eye"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208693/",
+      "added_at": "2026-12-19T00:57:58Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-19T00:58:01Z",
+      "summary_zh": {
+        "headline": "直立姿勢 CT 顯示下眼瞼-頰部交界線重力依賴性下移，影響下眼瞼年輕化手術評估。",
+        "points": [
+          "單一病例研究：52 歲女性雙側下眼瞼脂肪疝，比較直立與仰臥 CT 影像及術後變化。",
+          "直立姿勢下眼瞼-頰部交界線下降幅度明顯：下降距離從直立 4.7 mm 減至仰臥 1.6 mm，前向投影從 13.2 mm 減至 11.7 mm。",
+          "傳統仰臥 CT 可能低估下眼瞼脂肪疝嚴重程度，直立 CT 提供更符合臨床評估姿勢的解剖資訊。",
+          "研究限制：單一病例報告，缺乏多數患者量化數據，需後續研究驗證臨床應用價值。"
+        ],
+        "relevance": 4,
+        "reason": "直接相關下眼瞼整形評估與手術規劃，但單一病例報告證據力有限，需更大樣本驗證。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-19T00:58:07Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43208674",
+      "title": "Dual Biologic Scaffold Implant-based Breast Reconstruction Using Acellular Dermal Matrix and Intact Fish Skin Graft.",
+      "journal": "PRS-GO",
+      "journal_full": "Plastic and reconstructive surgery. Global open",
+      "pub_date": "2026-12-17",
+      "abstract": "Implant-based breast reconstruction in irradiated patients is associated with high complication rates due to fibrosis, impaired vascularity, and chronic inflammation. Acellular dermal matrices (ADMs) provide structural support, whereas intact fish skin grafts (IFSGs) may enhance biologic integration. A 55-year-old woman with prior radiation and failed implant-based reconstruction underwent delayed reconstruction approximately 6 years later. A dual biologic scaffold approach was used, with ADM supporting the inferior pole and IFSG (7 × 10 cm) reinforcing the lateral chest wall. Serial expansion was completed over 12 sessions, followed by implant exchange. At the 38-month follow-up, the reconstruction remained stable without infection, wound complications, or implant loss. The combined use of ADMs and IFSGs may be considered as an adjunct in select high-risk patients. Further study is warranted.",
+      "doi": "10.1097/GOX.0000000000008305",
+      "authors": [
+        "Singh H",
+        "Ayhan EM",
+        "Caceres HS",
+        "Melendez MM"
+      ],
+      "year": "2026",
+      "volume": "14",
+      "issue": "12",
+      "pages": "e8305",
+      "topics": [
+        "wound"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208674/",
+      "added_at": "2026-12-19T00:57:58Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-19T00:58:01Z",
+      "summary_zh": {
+        "headline": "乳房重建中雙生物支架（ADM+魚皮）在放療患者的應用案例報告。",
+        "points": [
+          "單一病例報告，55歲放療後失敗重建患者，使用ADM搭配完整魚皮移植（7×10 cm）進行延遲重建。",
+          "38個月追蹤無感染、傷口併發症或植入物喪失，經12次序列擴張後植入物置換成功。",
+          "研究侷限於單一案例，缺乏對照組或系列病例數據，結論為「可考慮」而非實證支持。"
+        ],
+        "relevance": 1,
+        "reason": "乳房重建非五大主題範圍；雖涉及ADM與傷口處理，但應用於乳房而非慢性傷口照護。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-19T00:58:11Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43206268",
+      "title": "Evaluation of the effects of forces applied at different angles on the pterygomaxillary junction and adjacent anatomical structures during pterygoid osteotomy by finite element analysis.",
+      "journal": "IJOMS",
+      "journal_full": "International journal of oral and maxillofacial surgery",
+      "pub_date": "2026-12-17",
+      "abstract": "During Le Fort I osteotomy, proper separation of the pterygomaxillary junction (PMJ) is one of the most critical steps; incomplete or uncontrolled disjunction may result in serious complications. Using finite element analysis (FEA), the effects of mallet forces applied to the osteotome from different directions at the PMJ were evaluated. A three-dimensional finite element model of the maxilla and pterygoid region was generated from cone-beam computed tomography images of an edentulous adult patient. The osteotome was maintained in a fixed standard position at the PMJ throughout all simulations, and mallet force direction was systematically varied using a clock-face reference system. Five loading scenarios were simulated: a vertical force directed along the long axis of the osteotome and forces applied at 12, 3, 6, and 9 o'clock directions, all with a 20° inclination relative to the osteotome except for the vertical force. von Mises and principal stresses in the pterygoid plates and adjacent regions were calculated. The vertically applied force produced the lowest maximum von Mises stress (10.08 MPa), with stress localized around the osteotomy line and minimal distribution to adjacent structures. The highest maximum stresses were observed for the 3 and 9 o'clock directions (156.59 MPa and 137.17 MPa, respectively), with irregular and wider stress distributions. These findings indicate that the direction of the mallet force during pterygoid osteotomy is a critical parameter determining the mechanical response of the pterygoid plate, and the force should be applied vertically to avoid extensive and excessive stress and complications.",
+      "doi": "10.1016/j.ijom.2026.11.028",
+      "authors": [
+        "Basegmez D",
+        "Uckan S"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "contour"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206268/",
+      "added_at": "2026-12-19T00:57:58Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-19T00:58:02Z",
+      "summary_zh": {
+        "headline": "Le Fort I 翼狀突骨切除時，垂直向下錘擊力可最小化翼狀突板應力，降低併發症風險。",
+        "points": [
+          "有限元素分析模型基於單一無齒顎患者的錐形束電腦斷層掃描影像建立，模擬五種錘擊方向（垂直及時鐘方向12、3、6、9點）。",
+          "垂直力產生最低von Mises應力（10.08 MPa），應力集中於骨切線周圍；3點和9點方向應力最高（分別156.59和137.17 MPa），應力分布廣泛且不規則。",
+          "研究結論為垂直向下施力可避免過度應力和相鄰結構損傷，但樣本量極小（單一患者），外推性受限。"
+        ],
+        "relevance": 4,
+        "reason": "直接涉及Le Fort I正顎手術的翼狀突分離技巧，提供力學指導，但為體外模型研究，臨床驗證仍需進一步確認。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-19T00:58:15Z",
+        "basis": "abstract"
+      }
+    },
     {
       "pmid": "43199629",
       "title": "Long-Term Transcolumellar Scar Outcomes After Open Rhinoplasty: Suture Material and Photograph-Based Nasal Skin Thickness Classification.",
@@ -1801,7 +1917,7 @@
       "added_at": "2026-11-18T03:14:47Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-18T03:14:49Z",
+      "oa_checked_at": "2026-12-19T00:58:02Z",
       "summary_zh": {
         "headline": "玻尿酸與類固醇眼下注射對甲狀腺眼病上眼瞼縮小均有效，安全性可接受。",
         "points": [
@@ -1846,7 +1962,7 @@
       "added_at": "2026-11-18T03:14:47Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-18T03:14:49Z",
+      "oa_checked_at": "2026-12-19T00:58:02Z",
       "summary_zh": {
         "headline": "保留式facelift相比deep plane facelift在3D影像量化中顯示更大的軟組織位移。",
         "points": [
@@ -1890,7 +2006,7 @@
       "added_at": "2026-11-18T03:14:47Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-18T03:14:50Z",
+      "oa_checked_at": "2026-12-19T00:58:02Z",
       "summary_zh": {
         "headline": "中東地區鼻整形手術結合功能與美學考量，患者滿意度顯著提升。",
         "points": [
