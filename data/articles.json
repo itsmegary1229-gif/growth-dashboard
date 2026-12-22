@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:51:03Z",
+  "generated_at": "2026-12-22T02:57:14Z",
   "articles": [
     {
       "pmid": "43208693",
@@ -1667,9 +1667,9 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43064613/",
       "added_at": "2026-11-22T01:49:14Z",
-      "oa_url": null,
-      "oa_pdf": false,
-      "oa_checked_at": "2026-11-22T01:49:17Z",
+      "oa_url": "https://www.ijoms.com/article/S0901-5027(26)00509-6/pdf",
+      "oa_pdf": true,
+      "oa_checked_at": "2026-12-22T02:57:16Z",
       "summary_zh": {
         "headline": "虛擬正顎手術計畫在複雜顏面異常的精準度：顴骨位置偏差最大。",
         "points": [
