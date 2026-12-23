@@ -1,6 +1,85 @@
 {
-  "generated_at": "2026-12-22T02:57:14Z",
+  "generated_at": "2026-12-23T01:53:39Z",
   "articles": [
+    {
+      "pmid": "43227095",
+      "title": "Response to: Regional Facial Rejuvenation Rankings: Statistical Dependence, Modification Magnitude, and Clinical Interpretation.",
+      "journal": "ASJ",
+      "journal_full": "Aesthetic surgery journal",
+      "pub_date": "2026-12-22",
+      "abstract": "",
+      "doi": "10.1093/asj/sjag283",
+      "authors": [
+        "Bravo FG",
+        "Ch'ng S"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "rejuv"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227095/",
+      "added_at": "2026-12-23T01:53:30Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-23T01:53:32Z",
+      "summary_zh": {
+        "headline": "對區域臉部年輕化排名統計方法的回應意見",
+        "points": [
+          "這是對先前研究的回應文章，討論區域臉部年輕化手術排名的統計依賴性與臨床解釋問題",
+          "無摘要可供參考，僅依標題判斷為方法論討論"
+        ],
+        "relevance": 2,
+        "reason": "回應文章，非原始研究；涉及年輕化但重點在統計方法論而非臨床技巧或決策。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-23T01:53:35Z",
+        "basis": "title"
+      }
+    },
+    {
+      "pmid": "43223721",
+      "title": "Influence of patient- and region-specific material properties on orthognathic soft-tissue simulation.",
+      "journal": "IJOMS",
+      "journal_full": "International journal of oral and maxillofacial surgery",
+      "pub_date": "2026-12-21",
+      "abstract": "Physics-based soft-tissue simulation in orthognathic surgery commonly assumes uniform material properties across patients and facial regions despite well-documented biomechanical variability. This controlled in silico analysis of retrospectively collected data from 30 patients who underwent bimaxillary orthognathic surgery investigated whether introducing region-specific stiffness variations leads to measurable differences in predicted soft-tissue outcomes. For each patient, finite element simulations were performed under two extreme but physiologically plausible stiffness conditions. Differences between simulations were quantified as the proportion of surgically involved facial surface exhibiting more than 1 mm deviation, the maximum localized deviation per subject, and the proportion of patients exceeding predefined surface-area thresholds. Substantial interpatient variability was observed. The median proportion of surgically involved surface exceeding 1 mm was 1.01% (IQR 0.37-3.34%; bootstrap 95% CI 0.52-2.61). Furthermore, 50% of patients demonstrated more than 1% of the surgically involved surface exceeding 1 mm deviation, 17% exceeded 5%, and 7% exceeded 10%. These findings demonstrate that patient- and region-specific material properties represent a meaningful source of variability in physics-based soft-tissue predictions. While the median impact was modest, the high interpatient heterogeneity suggests that material-property assignment should be considered as a potential source of variability in soft-tissue simulation.",
+      "doi": "10.1016/j.ijom.2026.12.008",
+      "authors": [
+        "Kim D",
+        "Soubra Y",
+        "Dharia R",
+        "Xu S",
+        "Yan P",
+        "Gateno J"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "contour"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223721/",
+      "added_at": "2026-12-23T01:53:30Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-23T01:53:32Z",
+      "summary_zh": {
+        "headline": "正顎手術軟組織模擬中，患者與區域特異性材料特性造成中位數1%但高度個體差異的預測偏差。",
+        "points": [
+          "30名雙頜正顎手術患者的有限元素模擬研究，比較均勻vs.區域特異性硬度設定對軟組織預測的影響。",
+          "中位數1.01%的手術區域表面超過1mm偏差（IQR 0.37-3.34%），但50%患者超過1%、17%超過5%、7%超過10%，顯示高度個體異質性。",
+          "結論：材料特性指派應視為軟組織模擬的重要變異來源，尤其對某些患者可能產生臨床顯著影響。"
+        ],
+        "relevance": 4,
+        "reason": "正顎手術軟組織預測工具的基礎研究，有助優化術前模擬準確性，但非直接臨床決策或手術技巧。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-23T01:53:39Z",
+        "basis": "abstract"
+      }
+    },
     {
       "pmid": "43208693",
       "title": "Upright Computed Tomography Reveals Posture-dependent Inferior Extension of the Lid-Cheek Junction: Implications for Lower Eyelid Rejuvenation.",
