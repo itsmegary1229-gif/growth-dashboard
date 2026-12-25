@@ -1,6 +1,142 @@
 {
-  "generated_at": "2026-12-24T02:05:28Z",
+  "generated_at": "2026-12-25T02:00:16Z",
   "articles": [
+    {
+      "pmid": "43234665",
+      "title": "Preoperative optimization and risk stratification in orthognathic surgery: a scoping review of nutritional factors and laboratory parameters relevant to enhanced recovery.",
+      "journal": "IJOMS",
+      "journal_full": "International journal of oral and maxillofacial surgery",
+      "pub_date": "2026-12-24",
+      "abstract": "Optimizing nutritional status and correcting laboratory abnormalities before orthognathic surgery may reduce complications and promote faster recovery, but the evidence has not been systematically evaluated. This scoping review was part of the Framework for Orthognathic Recovery and Consensus-based Enhanced Recovery (FORCE), an international initiative aiming to develop the first evidence- and consensus-based guideline for enhanced recovery after orthognathic surgery. Eight databases were searched for English-language studies published between 2000 and 2025. Studies of orthognathic surgery patients assessing preoperative optimization or risk stratification using nutritional, laboratory, or anthropometric parameters and reporting enhanced-recovery-relevant outcomes were included. Risk of bias was assessed using design-appropriate tools. Twenty-one studies (3999 patients) met inclusion criteria. Evidence suggested that preoperative optimization should prioritize identifying and correcting anemia/iron deficiency, avoiding routine pre-deposit autologous blood donation, applying selective blood conservation strategies, and providing structured nutritional support, particularly in more complex cases. The most consistent risk stratification supported operative duration and procedure complexity, baseline hemoglobin/hematocrit, body mass index or blood volume reserve, and selected hemostatic markers. Routine coagulation tests alone showed limited predictive value in otherwise healthy patients. Risk of bias was generally low to moderate, with main concerns including inadequate control of confounding, incomplete follow-up or missing data, and high risk of bias in all prediction model studies. The overall certainty of evidence was mostly low to very low. Enhanced recovery after orthognathic surgery may benefit from combining targeted preoperative optimization with individualized risk stratification focused on anemia, nutrition, bleeding risk, and operative complexity.",
+      "doi": "10.1016/j.ijom.2026.12.006",
+      "authors": [
+        "Parize H",
+        "Duran-Vallès F",
+        "Capell MR",
+        "Koehne T",
+        "Bär AK",
+        "Al-Nawas B",
+        "Haers P",
+        "Kessler P",
+        "Swennen GRJ",
+        "Kleinheinz J",
+        "FORCE Group"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "contour"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234665/",
+      "added_at": "2026-12-25T02:00:01Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-25T02:00:03Z",
+      "summary_zh": {
+        "headline": "正顎手術前營養優化與風險分層：系統性回顧建議針對貧血、營養與出血風險的策略。",
+        "points": [
+          "納入21項研究、3999名患者的範圍回顧，評估術前營養優化與風險分層對加速康復的影響。",
+          "建議優先識別與矯正貧血/缺鐵、避免常規自體血預存、採用選擇性輸血保護策略、提供結構化營養支持。",
+          "風險分層應關注手術時間、複雜度、基礎血紅蛋白/血容比、BMI、血容量儲備與止血標記；常規凝血檢查在健康患者預測價值有限。",
+          "整體證據確定性低至極低，主要限制為混淆因子控制不足、追蹤不完整與預測模型偏差風險高。"
+        ],
+        "relevance": 4,
+        "reason": "直接針對正顎手術的術前優化與風險評估，提供臨床決策指引，但證據等級低且多為回顧性分析。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-25T02:00:09Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43234664",
+      "title": "Are in-house splints comparable to outsourced splints in reproducing planned occlusion in orthognathic surgery?",
+      "journal": "IJOMS",
+      "journal_full": "International journal of oral and maxillofacial surgery",
+      "pub_date": "2026-12-23",
+      "abstract": "The purpose of the current study was to compare how closely in-house (IH) and outsourced (OS) splints reproduce planned occlusion in orthognathic surgery. This in vitro retrospective study included subjects who underwent orthognathic surgery at Virginia Commonwealth University between 2023 and 2024. The IH splints were made using three-dimensional (3D) printing, and OS splints were fabricated by a third-party provider. Dental models were mounted using each type of splint, scanned, and compared with corresponding virtual surgical planning (VSP) occlusions. The primary outcome was trueness, which is defined as the root mean square (RMS) deviation (mm) between the planned and splint-based occlusion. The equivalence between workflows was assessed using two one-sided t-tests (TOST), and paired t-tests were used for comparisons. Fifteen subjects (13 female, two male) were included (median age 22 years; interquartile range (IQR) 18 to 38). No significant associations were found between RMS deviation and age, sex, or procedure type. Mean RMS deviation was 0.19 mm (95% CI 0.16-0.23) for OS splints and 0.19 mm (95% CI 0.15-0.24) for IH splints. TOST confirmed equivalence within ± 0.2 mm (mean difference -0.002 mm; 90% CI -0.042 to 0.038; P <0.001). Comparison of VSP occlusions and splint-rendered occlusions showed a mean RMS deviation of 0.49 mm, with no statistically significant difference (P = 0.95). IH and OS splints demonstrate equivalent accuracy in reproducing planned occlusion. IH fabrication represents a viable alternative to OS production; however, further clinical validation is warranted.",
+      "doi": "10.1016/j.ijom.2026.12.013",
+      "authors": [
+        "Diskin N",
+        "Tüfekçi E",
+        "Carrico CK",
+        "Rabinowitz YA"
+      ],
+      "year": "2026",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "topics": [
+        "contour"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234664/",
+      "added_at": "2026-12-25T02:00:01Z",
+      "oa_url": null,
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-25T02:00:03Z",
+      "summary_zh": {
+        "headline": "3D列印自製咬合板與外包咬合板在正顎手術中再現計畫咬合的精度相當。",
+        "points": [
+          "15名受試者（中位年齡22歲）的體外研究，比較自製與外包咬合板對虛擬手術計畫咬合的再現精度。",
+          "自製咬合板均方根偏差0.19 mm、外包咬合板0.19 mm，TOST確認兩者在±0.2 mm內等效（P<0.001）。",
+          "咬合板再現咬合與虛擬計畫咬合的偏差為0.49 mm，無顯著差異（P=0.95）。",
+          "限制：樣本數小（n=15）、體外研究、未進行臨床驗證，需進一步臨床確認。"
+        ],
+        "relevance": 4,
+        "reason": "正顎手術咬合板精度直接影響手術成功，但樣本小、體外研究、缺臨床驗證。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-25T02:00:13Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43236986",
+      "title": "Large Language Models Versus Human Reference Standards in Plastic Surgery Patient Education: A Systematic Review.",
+      "journal": "PRS-GO",
+      "journal_full": "Plastic and reconstructive surgery. Global open",
+      "pub_date": "2026-12-22",
+      "abstract": "BACKGROUND: Large language models (LLMs) are increasingly used for plastic surgery patient education, but their performance relative to surgeons and human reference standards remains uncertain.\n\nMETHODS: This systematic review followed Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines, with databases searched through March 2026. Eligible studies compared LLM responses to patient-oriented plastic surgery questions with surgeon-generated responses, physician-authored materials, or guideline-based standards. Outcomes included accuracy, completeness, empathy, readability, educational quality, and guideline concordance. Findings were synthesized narratively owing to heterogeneity.\n\nRESULTS: Ten comparative studies, predominantly observational or cross-sectional, addressed cleft/craniofacial surgery, rhinoplasty, oculofacial surgery, breast reconstruction, and gender-affirmation surgery. Performance varied by domain and comparator. In rhinoplasty, ChatGPT-4 and Gemini scored higher in completeness and communication; in blepharoplasty, ChatGPT-4 showed comparable accuracy and greater comprehensiveness than surgeons. In cleft care, LLMs were less accurate than experienced surgeons in controversial scenarios and provided limited postoperative actionability. In breast reconstruction, responses showed higher empathy but weaker oncological reasoning. In gender-affirmation surgery, ChatGPT-3.5 demonstrated strong educational quality and guideline concordance but lower readability. Responses were generally more comprehensive and empathetic, with limitations in nuanced, postoperative, and safety-sensitive contexts.\n\nCONCLUSIONS: LLMs may support patient education in plastic surgery but should not replace surgeon-led counseling, particularly in complex scenarios requiring individualized judgment. Most evaluated models have since been superseded, and current-generation comparative performance remains uncertain.",
+      "doi": "10.1097/GOX.0000000000008292",
+      "authors": [
+        "Fukumoto-Inukai KA",
+        "Cura-Rodríguez LD",
+        "Rodríguez-Sosa SH",
+        "Sandoval-Polito A",
+        "Bejar-Chapa M",
+        "Llamas-Ostos AN",
+        "Romero-Velázquez IE",
+        "de Jesús-Fernández C",
+        "Martínez-Wagner R",
+        "Jiménez-Murat Y"
+      ],
+      "year": "2026",
+      "volume": "14",
+      "issue": "12",
+      "pages": "e8292",
+      "topics": [
+        "eye",
+        "nose"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236986/",
+      "added_at": "2026-12-25T02:00:01Z",
+      "oa_url": "https://doi.org/10.1097/gox.0000000000008292",
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-25T02:00:03Z",
+      "summary_zh": {
+        "headline": "大型語言模型在整形外科患教中表現不一，不應取代醫師諮詢。",
+        "points": [
+          "系統性回顧納入10項研究，涵蓋鼻整形、眼瞼手術、唇顎裂等領域，採敘述性統合。",
+          "鼻整形與眼瞼手術中ChatGPT-4表現較佳；但在複雜情境、術後照護與安全敏感議題上表現受限。",
+          "LLM回應通常更完整、同理心更強，但在爭議性臨床決策與個別化判斷上不如資深醫師。"
+        ],
+        "relevance": 2,
+        "reason": "涉及患教工具評估，非直接臨床手術或技巧改進，屬邊際相關。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-25T02:00:16Z",
+        "basis": "abstract"
+      }
+    },
     {
       "pmid": "43227095",
       "title": "Response to: Regional Facial Rejuvenation Rankings: Statistical Dependence, Modification Magnitude, and Clinical Interpretation.",
@@ -1583,7 +1719,7 @@
       "added_at": "2026-11-24T05:41:18Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-24T05:41:21Z",
+      "oa_checked_at": "2026-12-25T02:00:03Z",
       "summary_zh": {
         "headline": "牙齒定位輔助的客製化手術導板系統可支援微創 Le Fort I 截骨術。",
         "points": [
@@ -1622,7 +1758,7 @@
       "added_at": "2026-11-24T05:41:18Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-24T05:41:21Z",
+      "oa_checked_at": "2026-12-25T02:00:04Z",
       "summary_zh": {
         "headline": "內視鏡facelift術中測量顴面神經解剖變異，提供安全剝離指引。",
         "points": [
@@ -1664,7 +1800,7 @@
       "added_at": "2026-11-24T05:41:18Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-24T05:41:21Z",
+      "oa_checked_at": "2026-12-25T02:00:04Z",
       "summary_zh": {
         "headline": "改良式conjoint fascial sheath懸吊術對先天性重度眼瞼下垂的3年療效在兒童與成人相當。",
         "points": [
@@ -3690,7 +3826,7 @@
       "added_at": "2026-10-24T23:52:40Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-24T05:41:21Z",
+      "oa_checked_at": "2026-12-25T02:00:04Z",
       "summary_zh": {
         "headline": "內視鏡額部拉提主動識別神經可減少術後感覺異常，改善患者滿意度。",
         "points": [
@@ -3730,7 +3866,7 @@
       "added_at": "2026-10-24T23:52:40Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-24T05:41:21Z",
+      "oa_checked_at": "2026-12-25T02:00:04Z",
       "summary_zh": {
         "headline": "淺層耳下腺減容術可改善頸部輪廓，66%患者達顯著改善，併發症率15.3%。",
         "points": [
