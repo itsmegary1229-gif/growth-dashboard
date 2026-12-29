@@ -1,6 +1,131 @@
 {
-  "generated_at": "2026-12-28T01:51:00Z",
+  "generated_at": "2026-12-29T04:05:53Z",
   "articles": [
+    {
+      "pmid": "43246130",
+      "title": "Mandarin Cap Graft: An Innovative Approach to Nasal Tip Modification in Autologous Costal Cartilage Rhinoplasty.",
+      "journal": "PRS-GO",
+      "journal_full": "Plastic and reconstructive surgery. Global open",
+      "pub_date": "2026-12-24",
+      "abstract": "Precise control of multiple subunits is essential for fine-tuning the nasal tip. This article introduces a novel tip modification graft-the \"Mandarin cap graft,\" designed to facilitate nasal tip refinement and improve transition between aesthetic subunits. Named for its resemblance to the ceremonial hats worn by officials during the Tang and Song dynasties in China, this graft optimizes the nasal tip definition, conceals the columellar support structure, and enables a smooth transition between the tip and surrounding subaesthetic units. The article further explores the design, technical advantages, indications, and clinical applications of the graft.",
+      "doi": "10.1097/GOX.0000000000008317",
+      "authors": [
+        "Hu J",
+        "Feng Y",
+        "Zhao D",
+        "Liu Y"
+      ],
+      "year": "2026",
+      "volume": "14",
+      "issue": "12",
+      "pages": "e8317",
+      "topics": [
+        "nose"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43246130/",
+      "added_at": "2026-12-29T04:04:36Z",
+      "oa_url": "https://doi.org/10.1097/gox.0000000000008317",
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-29T04:04:38Z",
+      "summary_zh": {
+        "headline": "橘郡帽狀移植：自體肋軟骨鼻整形中的新型鼻尖修飾技術",
+        "points": [
+          "新型移植物設計，用於精細控制鼻尖多個美學亞單位，改善鼻尖與周圍結構的過渡",
+          "移植物名稱源自中國唐宋官帽外形，可優化鼻尖定義、隱藏柱支撐結構",
+          "文章介紹移植物設計、技術優勢、適應症與臨床應用，但無具體手術結果或對照數據"
+        ],
+        "relevance": 4,
+        "reason": "屬鼻尖整形創新技術，有臨床應用價值，但缺乏實證數據支持療效。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-29T04:05:45Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43246127",
+      "title": "Staged Scalp Reconstruction Using Sequential Layering of Biodegradable Temporizing Matrix After Dog-bite Avulsion.",
+      "journal": "PRS-GO",
+      "journal_full": "Plastic and reconstructive surgery. Global open",
+      "pub_date": "2026-12-24",
+      "abstract": "Extensive scalp avulsion with exposed calvaria is a major reconstructive challenge, particularly when free tissue transfer is unfavorable in physiologically unstable patients. A biodegradable temporizing matrix (BTM) offers a potential staged alternative. A 67-year-old woman sustained a subtotal scalp avulsion (~800 cm2, 60%-70% of scalp surface area) with exposed calvaria after a multidog attack. Given recent critical polytrauma, cumulative anesthetic burden, and limited social support, free tissue transfer was not favored. After serial debridement and calvarial burring to achieve punctate bleeding, sequential NovoSorb BTM was applied in 2 layers with adjunctive negative pressure wound therapy and a silver-impregnated interface, followed by split-thickness skin grafting. Complete BTM integration occurred within 8 weeks, producing a vascularized neodermal scaffold subjectively estimated at 4-6 mm thick. Skin grafting achieved near-complete take by postoperative day 7, with stable short-term scalp coverage at 2 weeks and no infectious complications during treatment. Long-term follow-up was unavailable; a later unrelated visit for new trauma showed no gross wound breakdown but did not represent formal reconstructive follow-up. Staged, sequential BTM with negative pressure wound therapy is a feasible reconstructive option for extensive scalp defects with exposed calvaria in select high-risk patients when free tissue transfer is not favored, though longer follow-up is needed to establish durability.",
+      "doi": "10.1097/GOX.0000000000008356",
+      "authors": [
+        "Haghighi MP",
+        "Bahsoun SA",
+        "McKee RM",
+        "Dadireddy KC"
+      ],
+      "year": "2026",
+      "volume": "14",
+      "issue": "12",
+      "pages": "e8356",
+      "topics": [
+        "wound"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43246127/",
+      "added_at": "2026-12-29T04:04:36Z",
+      "oa_url": "https://doi.org/10.1097/gox.0000000000008356",
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-29T04:04:38Z",
+      "summary_zh": {
+        "headline": "分層生物可降解暫時基質搭配負壓治療可作為廣泛頭皮缺損的分期重建選項。",
+        "points": [
+          "67歲女性犬咬傷導致約800 cm²頭皮全層缺損（佔頭皮60-70%）合併露出顱骨，因多重創傷不適合游離組織移植。",
+          "採用序列式NovoSorb BTM雙層鋪設搭配負壓傷口治療，8週內完全整合形成4-6 mm厚血管化新皮膚基質。",
+          "分層植皮術於術後第7天幾近完全存活，術後2週達穩定頭皮覆蓋，治療期間無感染併發症，但缺乏長期追蹤資料。"
+        ],
+        "relevance": 3,
+        "reason": "屬慢性傷口重建範疇，但為單一病例報告，缺乏長期追蹤，臨床應用證據有限。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-29T04:05:49Z",
+        "basis": "abstract"
+      }
+    },
+    {
+      "pmid": "43246113",
+      "title": "Dual-plane Eyebrow Suspension Using the Yuwei (Fishtail) Fascia Lata Sling in Facial Paralysis.",
+      "journal": "PRS-GO",
+      "journal_full": "Plastic and reconstructive surgery. Global open",
+      "pub_date": "2026-12-24",
+      "abstract": "Brow ptosis in facial nerve paralysis is a common sequela of temporal branch dysfunction, leading to eyelid pseudoptosis and aesthetic asymmetry. Effective correction requires brow elevation but also durable suspension, yet no gold-standard technique exists. We describe a dual-plane brow suspension technique via a coronal approach with a fascia lata sling. This technique was applied in a 56-year-old woman presenting with left facial paralysis following parotidectomy performed 5 years earlier. The first plane of dissection was subcutaneous, allowing access to the subbrow region where the fascia lata sling was subsequently secured. The second plane was subperiosteal, enabling the release of the superior attachments of the supraorbital rim. Once mobilization was achieved, a fascia lata graft was harvested. The caudal portion of the graft was divided into 2 limbs in a fishtail fashion, secured to the subbrow dermis at separate fixation points. Cranially, the sling was anchored using 3 fixation points: 2 full-thickness sutures passed through the contralateral functioning frontalis muscle and anchored to the periosteum, with an additional fixation to the dermis of the coronal scalp flap. At 6-month follow-up, improved brow symmetry was observed. The fishtail configuration allowed controlled tension distribution, while providing stable brow suspension.",
+      "doi": "10.1097/GOX.0000000000008344",
+      "authors": [
+        "Jaber GJ",
+        "Santoro C",
+        "D'Aietti E",
+        "D'Amico GA",
+        "Caddia G",
+        "Morelli Coppola M",
+        "di Summa PG",
+        "Chen HC"
+      ],
+      "year": "2026",
+      "volume": "14",
+      "issue": "12",
+      "pages": "e8344",
+      "topics": [
+        "eye"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43246113/",
+      "added_at": "2026-12-29T04:04:36Z",
+      "oa_url": "https://doi.org/10.1097/gox.0000000000008344",
+      "oa_pdf": false,
+      "oa_checked_at": "2026-12-29T04:04:39Z",
+      "summary_zh": {
+        "headline": "雙平面眉毛懸吊術搭配筋膜條帶用於顏面神經麻痺，6個月達到對稱改善。",
+        "points": [
+          "單一病例報告，56歲女性左側顏面麻痺患者（腮腺切除術後5年），採冠狀切口進行雙平面懸吊。",
+          "筋膜條帶採魚尾式分叉設計，下端固定於眉下真皮層，上端以3個固定點錨定於對側額肌與頭皮骨膜。",
+          "6個月追蹤顯示眉毛對稱性改善，魚尾構型可均勻分散張力並提供穩定懸吊效果。",
+          "限制：單一病例、短期追蹤、無與其他懸吊技術之比較數據。"
+        ],
+        "relevance": 4,
+        "reason": "眼周提眉手術相關，但針對顏面麻痺特殊情況；技術創新但證據等級低（單一病例）。",
+        "model": "claude-haiku-4-5-20251001",
+        "at": "2026-12-29T04:05:53Z",
+        "basis": "abstract"
+      }
+    },
     {
       "pmid": "43234665",
       "title": "Preoperative optimization and risk stratification in orthognathic surgery: a scoping review of nutritional factors and laboratory parameters relevant to enhanced recovery.",
@@ -3394,7 +3519,7 @@
       "added_at": "2026-10-30T01:28:05Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-29T02:44:35Z",
+      "oa_checked_at": "2026-12-29T04:04:39Z",
       "summary_zh": {
         "headline": "尾部中隔延伸移植物的側性是否影響鼻整形對稱性——基於照片分析的回覆意見",
         "points": [
@@ -3433,7 +3558,7 @@
       "added_at": "2026-10-30T01:28:05Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-29T02:44:35Z",
+      "oa_checked_at": "2026-12-29T04:04:39Z",
       "summary_zh": {
         "headline": "整形外科醫師需掌握牙科與正畸基礎，優化顱顎面手術的多科協作。",
         "points": [
@@ -3470,7 +3595,7 @@
       "added_at": "2026-10-30T01:28:05Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-29T02:44:36Z",
+      "oa_checked_at": "2026-12-29T04:04:39Z",
       "summary_zh": {
         "headline": "45年臨床經驗分享鼻整形手術的挑戰與難點",
         "points": [
@@ -3508,7 +3633,7 @@
       "added_at": "2026-10-30T01:28:05Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-29T02:44:36Z",
+      "oa_checked_at": "2026-12-29T04:04:39Z",
       "summary_zh": {
         "headline": "AI 年齡估算可量化拉皮效果，但低估患者主觀年輕化感受 35–50%。",
         "points": [
@@ -3551,7 +3676,7 @@
       "added_at": "2026-10-29T01:26:06Z",
       "oa_url": null,
       "oa_pdf": false,
-      "oa_checked_at": "2026-11-28T03:39:07Z",
+      "oa_checked_at": "2026-12-29T04:04:40Z",
       "summary_zh": {
         "headline": "單側顳顎關節置換後，對側髁突明顯骨吸收，假體位置穩定。",
         "points": [
